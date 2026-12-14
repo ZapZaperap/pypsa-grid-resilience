@@ -9,13 +9,12 @@ Use CPython 3.14. Run these commands from the project root.
 ```bash
 python3.14 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-notebooks.txt
 python -m single_outage.experiments
-python -m single_outage.plots
 python -m unittest discover -s tests -v
 ```
 
-In a new shell, run `source .venv/bin/activate` to reuse the environment. The verified run used Python 3.14.10, PyPSA 1.0.7, Linopy 0.10.1 and HiGHS 1.16.1 with one thread. The profiles are deterministic and require no downloaded data. [Run metadata](results/run.json) records the software versions, solver settings and network geometry. The [event summary](results/summary.csv), [hourly dispatch](results/hourly.csv), and [healthy-grid check](results/intact_baseline.csv) are saved in `single_outage/results/`. Generate PNG and PDF figures in `single_outage/figures/` with `python -m single_outage.plots`.
+In a new shell, run `source .venv/bin/activate` to reuse the environment. The verified run used Python 3.14.10, PyPSA 1.0.7, Linopy 0.10.1 and HiGHS 1.16.1 with one thread. The profiles are deterministic and require no downloaded data. [Run metadata](results/run.json) records the software versions, solver settings and network geometry. The [event summary](results/summary.csv), [hourly dispatch](results/hourly.csv), and [healthy-grid check](results/intact_baseline.csv) are saved in `single_outage/results/`. Open the [analysis notebook](analysis_single_outage.ipynb) to review the tables and regenerate the PNG and PDF figures. See the [project setup](../README.md#reproduce-the-results) for notebook execution.
 
 Edit [the model configuration](../src/config.py) for equipment and cost assumptions. [Network construction](../src/network.py) defines profiles and topology, [dispatch](../src/dispatch.py) solves and checks the physical model, and [the experiment runner](experiments.py) defines the reference grid and sensitivity cases.
 

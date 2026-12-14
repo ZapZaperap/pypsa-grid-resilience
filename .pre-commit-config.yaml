@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: clean-notebook-index
+        name: Check staged notebooks for outputs
+        entry: python scripts/notebook_policy.py
+        language: system
+        files: '\.ipynb$'
+        pass_filenames: false

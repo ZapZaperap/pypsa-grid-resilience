@@ -1,0 +1,5 @@
+-r requirements.txt
+jupyterlab==4.6.7
+ipykernel==7.4.0
+nbconvert==7.18.0
+pre-commit==4.7.0

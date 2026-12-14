@@ -18,6 +18,8 @@ from .planning import METRICS
 
 COLORS = ("#0072B2", "#A74C16")
 OBJECTIVES = ("Expected ENS", "Worst-case ENS")
+STYLE = {"font.size": 10, "pdf.fonttype": 42, "axes.spines.top": False,
+         "axes.spines.right": False}
 
 
 def topology(metadata: dict, folder: Path) -> None:
@@ -128,8 +130,7 @@ def sensitivity_choices(data: pd.DataFrame, folder: Path) -> None:
 
 def plot(results: Path, folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
-    plt.rcParams.update({"font.size": 10, "pdf.fonttype": 42, "axes.spines.top": False,
-                         "axes.spines.right": False})
+    plt.rcParams.update(STYLE)
     metadata = json.loads((results / "run.json").read_text())
     runs = pd.read_csv(results / "scenario_ens.csv", keep_default_na=False)
     scores = pd.read_csv(results / "portfolios.csv", index_col="portfolio", keep_default_na=False)

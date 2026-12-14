@@ -55,11 +55,12 @@ Activate the CPython 3.14 environment described in the [project README](../READM
 
 ```bash
 python -m uncertainty_planning.run
-python -m uncertainty_planning.plots
 python -m unittest discover -s tests -v
 ```
 
 The first command runs both reference and sensitivity cases. To update portfolio rankings and sensitivities from the saved dispatch, run `python -m uncertainty_planning.planning`. Outputs under `uncertainty_planning/results/` include `scenario_ens.csv`, `hourly.csv`, `portfolios.csv`, `sensitivity.csv`, `ens_check.csv`, and `run.json`. The latter records the package versions, solver, scenario definitions and reference selections from the original run. Figures are written separately as PNG and PDF pairs. The inputs are deterministic and the HiGHS solves use one thread each.
+
+The [analysis notebook](analysis_uncertainty_planning.ipynb) compares portfolios and regenerates the PNG and PDF figures. See the [project setup](../README.md#reproduce-the-results) for notebook execution.
 
 ## Results
 

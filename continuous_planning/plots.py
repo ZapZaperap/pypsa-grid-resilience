@@ -17,6 +17,7 @@ from .config import CAPACITIES, ROOT
 COLORS = {"expected": "#0072B2", "worst": "#AA4A18"}
 LABELS = {"expected": "Expected optimum", "worst": "Worst-case optimum"}
 ASSETS = ("Solar (MW)", "Battery power (MW)", "Battery energy (MWh)")
+STYLE = {"font.size": 9, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False}
 
 
 def capacities(data, folder):
@@ -96,8 +97,7 @@ def sensitivity(data, folder):
 
 def plot(results: Path, folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
-    plt.rcParams.update({"font.size": 9, "pdf.fonttype": 42, "axes.spines.top": False,
-                         "axes.spines.right": False})
+    plt.rcParams.update(STYLE)
     data = pd.read_csv(results / "solutions.csv")
     benchmarks = pd.read_csv(results / "level1_benchmarks.csv", keep_default_na=False)
     comparison = pd.read_csv(results / "comparison.csv", keep_default_na=False)

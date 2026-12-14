@@ -42,11 +42,12 @@ From the project root with the existing environment active:
 ```bash
 python -m mixed_integer_planning.run --pilot-only
 python -m mixed_integer_planning.run --skip-pilot
-python -m mixed_integer_planning.plots
 python -m unittest discover -s tests -v
 ```
 
 Running the study without flags runs the pilot and full study in sequence. The pilot uses Normal, Intertie trip and Both interties fail with renormalised original weights. The full model uses all seven, with the original weights in the reference case. The runner records chosen capacities, policy, line status, scenario ENS, hourly flows, big-M coefficients, enumeration, solve timings, node counts, and optimality gaps under `mixed_integer_planning/results/`. The solver uses one thread, feasibility tolerances of $10^{-8}$, zero relative MIP gap and $10^{-8}$ absolute MIP gap.
+
+The [analysis notebook](analysis_mixed_integer_planning.ipynb) compares the reference portfolios, policies and sensitivities and regenerates the figures. See the [project setup](../README.md#reproduce-the-results) for notebook execution.
 
 ## Results
 

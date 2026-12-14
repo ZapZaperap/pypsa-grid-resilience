@@ -63,11 +63,12 @@ From the project root with the [existing environment](../README.md) active:
 
 ```bash
 python -m continuous_planning.run
-python -m continuous_planning.plots
 python -m unittest discover -s tests -v
 ```
 
 The runner records solutions, event ENS, hourly schedules, Level 1 benchmarks and metadata under `continuous_planning/results/`. Plotting reads those files and writes PNG and PDF versions to `continuous_planning/figures/`. The benchmarks are regenerated with Level 1's fixed-capacity battery representation. The runner also compares them with the saved Level 1 reference if that file is present.
+
+The [analysis notebook](analysis_continuous_planning.ipynb) compares the saved solutions and exports PNG and PDF figures. See the [project setup](../README.md#reproduce-the-results) for notebook execution.
 
 ## Results
 

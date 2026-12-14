@@ -18,6 +18,7 @@ from .config import POLICIES, ROOT
 COLORS = ("#0072B2", "#A74C16")
 METRICS = ("expected_ens_mwh", "worst_ens_mwh")
 LABELS = ("Expected", "Worst-case")
+STYLE = {"font.size": 9, "pdf.fonttype": 42, "axes.spines.top": False, "axes.spines.right": False}
 
 
 def draw_grid(ax, status, flows=None):
@@ -174,8 +175,7 @@ def reference_events(events, folder):
 
 def plot(results: Path, folder: Path):
     folder.mkdir(parents=True, exist_ok=True)
-    plt.rcParams.update({"font.size": 9, "pdf.fonttype": 42, "axes.spines.top": False,
-                         "axes.spines.right": False})
+    plt.rcParams.update(STYLE)
     solutions = pd.read_csv(results / "solutions.csv")
     reference = solutions.loc[solutions.case == "Reference"]
     comparison = pd.read_csv(results / "comparison.csv")

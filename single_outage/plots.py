@@ -18,6 +18,11 @@ from .experiments import ROOT
 
 COLORS = dict(zip(SCENARIOS, ("#555555", "#0072B2", "#009E73", "#A45684")))
 MARKERS = dict(zip(SCENARIOS, ("o", "s", "^", "D")))
+STYLE = {
+    "font.size": 10, "axes.spines.top": False, "axes.spines.right": False,
+    "axes.grid": True, "grid.alpha": 0.25, "axes.axisbelow": True,
+    "pdf.fonttype": 42,
+}
 
 
 def topology(metadata: dict, folder: Path) -> None:
@@ -140,11 +145,7 @@ def sensitivity(summary: pd.DataFrame, folder: Path) -> None:
 
 def plot(results: Path, folder: Path) -> None:
     folder.mkdir(parents=True, exist_ok=True)
-    plt.rcParams.update({
-        "font.size": 10, "axes.spines.top": False, "axes.spines.right": False,
-        "axes.grid": True, "grid.alpha": 0.25, "axes.axisbelow": True,
-        "pdf.fonttype": 42,
-    })
+    plt.rcParams.update(STYLE)
     summary = pd.read_csv(results / "summary.csv")
     hourly = pd.read_csv(results / "hourly.csv")
     reference = summary.loc[summary.case == "Reference"]
