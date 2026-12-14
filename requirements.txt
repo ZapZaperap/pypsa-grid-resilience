@@ -1,0 +1,7 @@
+pypsa==1.0.7
+highspy==1.16.1
+numpy==2.4.6
+pandas==2.3.3
+matplotlib==3.10.8
+# Pin the optimization backend used by this PyPSA release.
+linopy==0.10.1

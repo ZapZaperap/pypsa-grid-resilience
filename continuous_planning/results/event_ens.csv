@@ -1,0 +1,183 @@
+case,objective,event,ens_mwh,weight
+Reference,expected,Normal,0.0,0.2
+Reference,expected,Intertie trip,879.4474252994971,0.25
+Reference,expected,City feeder trip,960.4075902767472,0.15
+Reference,expected,Low wind,232.797663271443,0.15
+Reference,expected,Intertie trip + low wind,879.4474252994971,0.1
+Reference,expected,Both interties fail,879.4474252994971,0.05
+Reference,expected,Heat stress,379.9001812383603,0.1
+Reference,worst,Normal,0.0,0.2
+Reference,worst,Intertie trip,876.3574440061498,0.25
+Reference,worst,City feeder trip,946.5962805621036,0.15
+Reference,worst,Low wind,251.45896725455185,0.15
+Reference,worst,Intertie trip + low wind,876.3574440061498,0.1
+Reference,worst,Both interties fail,876.3574440061498,0.05
+Reference,worst,Heat stress,394.3369696148543,0.1
+Budget 0M,expected,Normal,0.0,0.2
+Budget 0M,expected,Intertie trip,1240.5519637245668,0.25
+Budget 0M,expected,City feeder trip,1322.5861081419985,0.15
+Budget 0M,expected,Low wind,257.75588981494906,0.15
+Budget 0M,expected,Intertie trip + low wind,1240.5519637245668,0.1
+Budget 0M,expected,Both interties fail,1240.5519637245668,0.05
+Budget 0M,expected,Heat stress,665.5033297703981,0.1
+Budget 0M,worst,Normal,0.0,0.2
+Budget 0M,worst,Intertie trip,1240.5519637245668,0.25
+Budget 0M,worst,City feeder trip,1322.5861081419985,0.15
+Budget 0M,worst,Low wind,257.75588981494906,0.15
+Budget 0M,worst,Intertie trip + low wind,1240.5519637245668,0.1
+Budget 0M,worst,Both interties fail,1240.5519637245668,0.05
+Budget 0M,worst,Heat stress,665.5033297703981,0.1
+Budget 15M,expected,Normal,0.0,0.2
+Budget 15M,expected,Intertie trip,1138.009284729236,0.25
+Budget 15M,expected,City feeder trip,1220.0434291466677,0.15
+Budget 15M,expected,Low wind,254.26183275807784,0.15
+Budget 15M,expected,Intertie trip + low wind,1138.009284729236,0.1
+Budget 15M,expected,Both interties fail,1138.009284729236,0.05
+Budget 15M,expected,Heat stress,562.9606507750673,0.1
+Budget 15M,worst,Normal,0.0,0.2
+Budget 15M,worst,Intertie trip,1138.009284202777,0.25
+Budget 15M,worst,City feeder trip,1220.043428620209,0.15
+Budget 15M,worst,Low wind,254.2618327401392,0.15
+Budget 15M,worst,Intertie trip + low wind,1138.009284202777,0.1
+Budget 15M,worst,Both interties fail,1138.009284202777,0.05
+Budget 15M,worst,Heat stress,562.9606502486085,0.1
+Budget 30M,expected,Normal,0.0,0.2
+Budget 30M,expected,Intertie trip,1035.4666042501485,0.25
+Budget 30M,expected,City feeder trip,1117.50074866758,0.15
+Budget 30M,expected,Low wind,251.45896725455185,0.15
+Budget 30M,expected,Intertie trip + low wind,1035.4666042501485,0.1
+Budget 30M,expected,Both interties fail,1035.4666042501485,0.05
+Budget 30M,expected,Heat stress,460.6859364463184,0.1
+Budget 30M,worst,Normal,0.0,0.2
+Budget 30M,worst,Intertie trip,1035.4666036809879,0.25
+Budget 30M,worst,City feeder trip,1117.5007480984195,0.15
+Budget 30M,worst,Low wind,251.45896725455185,0.15
+Budget 30M,worst,Intertie trip + low wind,1035.4666036809879,0.1
+Budget 30M,worst,Both interties fail,1035.4666036809879,0.05
+Budget 30M,worst,Heat stress,460.6859359495359,0.1
+Budget 45M,expected,Normal,0.0,0.2
+Budget 45M,expected,Intertie trip,932.9239238854514,0.25
+Budget 45M,expected,City feeder trip,1014.9580683028829,0.15
+Budget 45M,expected,Low wind,251.45896725455185,0.15
+Budget 45M,expected,Intertie trip + low wind,932.9239238854514,0.1
+Budget 45M,expected,Both interties fail,932.9239238854514,0.05
+Budget 45M,expected,Heat stress,411.71748847306503,0.1
+Budget 45M,worst,Normal,0.0,0.2
+Budget 45M,worst,Intertie trip,932.9239231591985,0.25
+Budget 45M,worst,City feeder trip,1014.95806757663,0.15
+Budget 45M,worst,Low wind,251.45896725455185,0.15
+Budget 45M,worst,Intertie trip + low wind,932.9239231591985,0.1
+Budget 45M,worst,Both interties fail,932.9239231591985,0.05
+Budget 45M,worst,Heat stress,411.7174882603505,0.1
+Budget 70M,expected,Normal,0.0,0.2
+Budget 70M,expected,Intertie trip,816.8555568620558,0.25
+Budget 70M,expected,City feeder trip,895.8982757450628,0.15
+Budget 70M,expected,Low wind,181.40845580376566,0.15
+Budget 70M,expected,Intertie trip + low wind,816.8555568620558,0.1
+Budget 70M,expected,Both interties fail,816.8555568620558,0.05
+Budget 70M,expected,Heat stress,317.95724680186567,0.1
+Budget 70M,worst,Normal,0.0,0.2
+Budget 70M,worst,Intertie trip,824.9312583325461,0.25
+Budget 70M,worst,City feeder trip,862.2105926496345,0.15
+Budget 70M,worst,Low wind,244.98916049813815,0.15
+Budget 70M,worst,Intertie trip + low wind,824.9312583325461,0.1
+Budget 70M,worst,Both interties fail,824.9312583325461,0.05
+Budget 70M,worst,Heat stress,372.1077174227626,0.1
+Budget 85M,expected,Normal,0.0,0.2
+Budget 85M,expected,Intertie trip,754.7695767347618,0.25
+Budget 85M,expected,City feeder trip,831.1224332880267,0.15
+Budget 85M,expected,Low wind,131.45950707465,0.15
+Budget 85M,expected,Intertie trip + low wind,754.7695767347618,0.1
+Budget 85M,expected,Both interties fail,754.7695767347618,0.05
+Budget 85M,expected,Heat stress,255.9961552280807,0.1
+Budget 85M,worst,Normal,0.0,0.2
+Budget 85M,worst,Intertie trip,768.4625538505707,0.25
+Budget 85M,worst,City feeder trip,796.1266887740958,0.15
+Budget 85M,worst,Low wind,220.71941190199973,0.15
+Budget 85M,worst,Intertie trip + low wind,768.4625538505707,0.1
+Budget 85M,worst,Both interties fail,768.4625538505707,0.05
+Budget 85M,worst,Heat stress,331.03958874585044,0.1
+Empty battery,expected,Normal,0.0,0.2
+Empty battery,expected,Intertie trip,876.3574448933812,0.25
+Empty battery,expected,City feeder trip,946.596282007072,0.15
+Empty battery,expected,Low wind,251.45896725455185,0.15
+Empty battery,expected,Intertie trip + low wind,876.3574448933812,0.1
+Empty battery,expected,Both interties fail,876.3574448933812,0.05
+Empty battery,expected,Heat stress,394.3369698084433,0.1
+Empty battery,worst,Normal,0.0,0.2
+Empty battery,worst,Intertie trip,876.3574440061498,0.25
+Empty battery,worst,City feeder trip,946.5962805621036,0.15
+Empty battery,worst,Low wind,251.45896725455185,0.15
+Empty battery,worst,Intertie trip + low wind,876.3574440061498,0.1
+Empty battery,worst,Both interties fail,876.3574440061498,0.05
+Empty battery,worst,Heat stress,394.3369696148543,0.1
+30% initial charge,expected,Normal,0.0,0.2
+30% initial charge,expected,Intertie trip,876.3574448933811,0.25
+30% initial charge,expected,City feeder trip,946.5962820070717,0.15
+30% initial charge,expected,Low wind,251.45896725455185,0.15
+30% initial charge,expected,Intertie trip + low wind,876.3574448933811,0.1
+30% initial charge,expected,Both interties fail,876.3574448933811,0.05
+30% initial charge,expected,Heat stress,394.3369698084433,0.1
+30% initial charge,worst,Normal,0.0,0.2
+30% initial charge,worst,Intertie trip,876.3574440061499,0.25
+30% initial charge,worst,City feeder trip,946.5962805621037,0.15
+30% initial charge,worst,Low wind,251.45896725455185,0.15
+30% initial charge,worst,Intertie trip + low wind,876.3574440061499,0.1
+30% initial charge,worst,Both interties fail,876.3574440061499,0.05
+30% initial charge,worst,Heat stress,394.3369696148543,0.1
+Common-mode weight 20%,expected,Normal,0.0,0.168421052631579
+Common-mode weight 20%,expected,Intertie trip,876.3593541424166,0.2105263157894737
+Common-mode weight 20%,expected,City feeder trip,951.195678446137,0.12631578947368421
+Common-mode weight 20%,expected,Low wind,245.49788622464067,0.12631578947368421
+Common-mode weight 20%,expected,Intertie trip + low wind,876.3593541424166,0.0842105263157895
+Common-mode weight 20%,expected,Both interties fail,876.3593541424166,0.2
+Common-mode weight 20%,expected,Heat stress,388.3405639815833,0.0842105263157895
+Common-mode weight 20%,worst,Normal,0.0,0.168421052631579
+Common-mode weight 20%,worst,Intertie trip,876.3574440061498,0.2105263157894737
+Common-mode weight 20%,worst,City feeder trip,946.5962805621036,0.12631578947368421
+Common-mode weight 20%,worst,Low wind,251.45896725455185,0.12631578947368421
+Common-mode weight 20%,worst,Intertie trip + low wind,876.3574440061498,0.0842105263157895
+Common-mode weight 20%,worst,Both interties fail,876.3574440061498,0.2
+Common-mode weight 20%,worst,Heat stress,394.3369696148543,0.0842105263157895
+Common-mode weight 50%,expected,Normal,0.0,0.10526315789473685
+Common-mode weight 50%,expected,Intertie trip,875.8328524437038,0.13157894736842105
+Common-mode weight 50%,expected,City feeder trip,950.5153710126349,0.07894736842105263
+Common-mode weight 50%,expected,Low wind,248.51797288757916,0.07894736842105263
+Common-mode weight 50%,expected,Intertie trip + low wind,875.8328524437038,0.052631578947368425
+Common-mode weight 50%,expected,Both interties fail,875.8328524437038,0.5
+Common-mode weight 50%,expected,Heat stress,390.3928483080126,0.052631578947368425
+Common-mode weight 50%,worst,Normal,0.0,0.10526315789473685
+Common-mode weight 50%,worst,Intertie trip,876.3574440061498,0.13157894736842105
+Common-mode weight 50%,worst,City feeder trip,946.5962805621036,0.07894736842105263
+Common-mode weight 50%,worst,Low wind,251.45896725455185,0.07894736842105263
+Common-mode weight 50%,worst,Intertie trip + low wind,876.3574440061498,0.052631578947368425
+Common-mode weight 50%,worst,Both interties fail,876.3574440061498,0.5
+Common-mode weight 50%,worst,Heat stress,394.3369696148543,0.052631578947368425
+Solar cost +25%,expected,Normal,0.0,0.2
+Solar cost +25%,expected,Intertie trip,939.7601025869036,0.25
+Solar cost +25%,expected,City feeder trip,1021.7942470043351,0.15
+Solar cost +25%,expected,Low wind,251.45896725455185,0.15
+Solar cost +25%,expected,Intertie trip + low wind,939.7601025869036,0.1
+Solar cost +25%,expected,Both interties fail,939.7601025869036,0.05
+Solar cost +25%,expected,Heat stress,413.7197588573174,0.1
+Solar cost +25%,worst,Normal,0.0,0.2
+Solar cost +25%,worst,Intertie trip,939.760101860651,0.25
+Solar cost +25%,worst,City feeder trip,1021.7942462780826,0.15
+Solar cost +25%,worst,Low wind,251.45896725455185,0.15
+Solar cost +25%,worst,Intertie trip + low wind,939.760101860651,0.1
+Solar cost +25%,worst,Both interties fail,939.760101860651,0.05
+Solar cost +25%,worst,Heat stress,413.7197586446029,0.1
+Battery cost +25%,expected,Normal,0.0,0.2
+Battery cost +25%,expected,Intertie trip,876.3574448933807,0.25
+Battery cost +25%,expected,City feeder trip,946.5962820070712,0.15
+Battery cost +25%,expected,Low wind,251.45896725455185,0.15
+Battery cost +25%,expected,Intertie trip + low wind,876.3574448933807,0.1
+Battery cost +25%,expected,Both interties fail,876.3574448933807,0.05
+Battery cost +25%,expected,Heat stress,394.3369698084432,0.1
+Battery cost +25%,worst,Normal,0.0,0.2
+Battery cost +25%,worst,Intertie trip,876.3574440061499,0.25
+Battery cost +25%,worst,City feeder trip,946.5962805621037,0.15
+Battery cost +25%,worst,Low wind,251.45896725455185,0.15
+Battery cost +25%,worst,Intertie trip + low wind,876.3574440061499,0.1
+Battery cost +25%,worst,Both interties fail,876.3574440061499,0.05
+Battery cost +25%,worst,Heat stress,394.3369696148543,0.1

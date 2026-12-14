@@ -1,0 +1,7 @@
+portfolio,cost_meur,solar_mw,battery_mw,battery_mwh,expected_ens_mwh,worst_ens_mwh,worst_event
+None,0.0,0,0,0,799.8224181604087,1322.5861081419985,City feeder trip
+Battery,15.0,0,15,60,769.9510941187797,1289.3957480957438,City feeder trip
+PV15,15.0,15,0,0,732.6455672549127,1220.0434276202088,City feeder trip
+PV15 + Battery,30.0,15,15,60,702.774243213284,1186.8530675739544,City feeder trip
+PV30,30.0,30,0,0,665.599191733011,1117.5007470984192,City feeder trip
+PV30 + Battery,45.0,30,15,60,635.7050905516419,1084.310387052165,City feeder trip

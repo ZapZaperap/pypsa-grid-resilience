@@ -1,0 +1,86 @@
+{
+  "price_basis": "illustrative 2022 EUR",
+  "python": "3.14.10",
+  "packages": {
+    "pypsa": "1.0.7",
+    "linopy": "0.10.1",
+    "highspy": "1.16.1",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "events": [
+    {
+      "name": "Normal",
+      "weight": 0.2,
+      "failed": [],
+      "wind": 1.0,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Intertie trip",
+      "weight": 0.25,
+      "failed": [
+        "Critical"
+      ],
+      "wind": 1.0,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "City feeder trip",
+      "weight": 0.15,
+      "failed": [
+        "City feeder"
+      ],
+      "wind": 1.0,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Low wind",
+      "weight": 0.15,
+      "failed": [],
+      "wind": 0.45,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Intertie trip + low wind",
+      "weight": 0.1,
+      "failed": [
+        "Critical"
+      ],
+      "wind": 0.45,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Both interties fail",
+      "weight": 0.05,
+      "failed": [
+        "Critical",
+        "Bypass"
+      ],
+      "wind": 1.0,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Heat stress",
+      "weight": 0.1,
+      "failed": [],
+      "wind": 1.0,
+      "city_demand": 1.2,
+      "feeder_rating": 0.35
+    }
+  ],
+  "coupled_optimisations": 26,
+  "fixed_portfolio_blocks": 6,
+  "independent_dispatch_checks": 56,
+  "primary_tolerance_mwh": 1e-06,
+  "validation_tolerance": 1e-05,
+  "threads": 1,
+  "highspy_feasibility_tolerance": 1e-08,
+  "runtime_seconds": 508.71
+}

@@ -1,0 +1,265 @@
+case,event,portfolio,ens_mwh,objective_eur,cost_meur
+Reference,Normal,None,0.0,0.0,0.0
+Reference,Normal,Battery,0.0,0.0,15.0
+Reference,Normal,PV15,0.0,0.0,15.0
+Reference,Normal,PV15 + Battery,0.0,0.0,30.0
+Reference,Normal,PV30,0.0,0.0,30.0
+Reference,Normal,PV30 + Battery,0.0,0.0,45.0
+Reference,Normal,Feeder,0.0,0.0,10.0
+Reference,Normal,Feeder + Battery,0.0,0.0,25.0
+Reference,Normal,Feeder + PV15,0.0,0.0,25.0
+Reference,Normal,Feeder + PV15 + Battery,0.0,0.0,40.0
+Reference,Normal,Feeder + PV30,0.0,0.0,40.0
+Reference,Normal,Feeder + PV30 + Battery,0.0,0.0,55.0
+Reference,Normal,Tie,2.9824331355959472,46780.19903230421,30.0
+Reference,Normal,Tie + Battery,0.0,14421.384248985023,45.0
+Reference,Normal,Tie + PV15,2.9824331355959472,43045.554461110056,45.0
+Reference,Normal,Tie + PV15 + Battery,0.0,8505.420785111604,60.0
+Reference,Normal,Tie + PV30,2.9824331355959437,42075.774555262265,60.0
+Reference,Normal,Tie + PV30 + Battery,0.0,7535.64087926385,75.0
+Reference,Normal,Tie + Feeder,2.9824331355959472,46780.19903230421,40.0
+Reference,Normal,Tie + Feeder + Battery,0.0,14421.384248985023,55.0
+Reference,Normal,Tie + Feeder + PV15,2.9824331355959472,43045.554461110056,55.0
+Reference,Normal,Tie + Feeder + PV15 + Battery,0.0,8505.420785111604,70.0
+Reference,Normal,Tie + Feeder + PV30,2.9824331355959437,42075.774555262265,70.0
+Reference,Normal,Tie + Feeder + PV30 + Battery,0.0,7535.64087926385,85.0
+Reference,Intertie trip,None,1240.5519637245668,12442239.637245668,0.0
+Reference,Intertie trip,Battery,1207.3616036783123,12110369.22714317,15.0
+Reference,Intertie trip,PV15,1138.0092832027772,11416812.832027772,15.0
+Reference,Intertie trip,PV15 + Battery,1104.8189231565227,11084942.421925275,30.0
+Reference,Intertie trip,PV30,1035.4666026809878,10391386.026809877,30.0
+Reference,Intertie trip,PV30 + Battery,1002.2762426347333,10059515.616707379,45.0
+Reference,Intertie trip,Feeder,1240.5519637245668,12442239.637245668,10.0
+Reference,Intertie trip,Feeder + Battery,1207.3616036783123,12110369.22714317,25.0
+Reference,Intertie trip,Feeder + PV15,1138.0092832027772,11416812.832027772,25.0
+Reference,Intertie trip,Feeder + PV15 + Battery,1104.8189231565227,11084942.421925275,40.0
+Reference,Intertie trip,Feeder + PV30,1035.4666026809878,10391386.026809877,40.0
+Reference,Intertie trip,Feeder + PV30 + Battery,1002.2762426347333,10059515.616707379,55.0
+Reference,Intertie trip,Tie,400.55196372456675,4042239.637245667,30.0
+Reference,Intertie trip,Tie + Battery,367.36160367831235,3710369.2271431694,45.0
+Reference,Intertie trip,Tie + PV15,312.66890655668004,3162162.997581719,45.0
+Reference,Intertie trip,Tie + PV15 + Battery,267.0178666596082,2706944.3176359795,60.0
+Reference,Intertie trip,Tie + PV30,284.12499264527384,2870434.130792646,60.0
+Reference,Intertie trip,Tie + PV30 + Battery,210.60431971677178,2139333.7859819066,75.0
+Reference,Intertie trip,Tie + Feeder,400.55196372456675,4042239.637245667,40.0
+Reference,Intertie trip,Tie + Feeder + Battery,367.36160367831235,3710369.2271431694,55.0
+Reference,Intertie trip,Tie + Feeder + PV15,312.66890655668004,3162162.997581719,55.0
+Reference,Intertie trip,Tie + Feeder + PV15 + Battery,267.0178666596082,2706944.3176359795,70.0
+Reference,Intertie trip,Tie + Feeder + PV30,284.12499264527384,2870434.130792646,70.0
+Reference,Intertie trip,Tie + Feeder + PV30 + Battery,210.60431971677178,2139333.7859819066,85.0
+Reference,City feeder trip,None,1322.5861081419985,13262581.081419984,0.0
+Reference,City feeder trip,Battery,1289.395748095744,12930710.671317486,15.0
+Reference,City feeder trip,PV15,1220.0434276202088,12237154.276202088,15.0
+Reference,City feeder trip,PV15 + Battery,1186.8530675739544,11905283.86609959,30.0
+Reference,City feeder trip,PV30,1117.5007470984192,11211727.470984193,30.0
+Reference,City feeder trip,PV30 + Battery,1084.310387052165,10879857.060881695,45.0
+Reference,City feeder trip,Feeder,1322.5861081419985,13262581.081419984,10.0
+Reference,City feeder trip,Feeder + Battery,1289.395748095744,12930710.671317486,25.0
+Reference,City feeder trip,Feeder + PV15,1220.0434276202088,12237154.276202088,25.0
+Reference,City feeder trip,Feeder + PV15 + Battery,1186.8530675739544,11905283.86609959,40.0
+Reference,City feeder trip,Feeder + PV30,1117.5007470984192,11211727.470984193,40.0
+Reference,City feeder trip,Feeder + PV30 + Battery,1084.310387052165,10879857.060881695,55.0
+Reference,City feeder trip,Tie,482.58610814199835,4862581.081419984,30.0
+Reference,City feeder trip,Tie + Battery,449.39574809574395,4530710.671317486,45.0
+Reference,City feeder trip,Tie + PV15,380.04342762020883,3837154.276202088,45.0
+Reference,City feeder trip,Tie + PV15 + Battery,346.85306757395443,3505283.8660995904,60.0
+Reference,City feeder trip,Tie + PV30,304.3238268137048,3077678.3063612483,60.0
+Reference,City feeder trip,Tie + PV30 + Battery,248.3338490094577,2520114.4800723814,75.0
+Reference,City feeder trip,Tie + Feeder,482.58610814199835,4862581.081419984,40.0
+Reference,City feeder trip,Tie + Feeder + Battery,449.39574809574395,4530710.671317486,55.0
+Reference,City feeder trip,Tie + Feeder + PV15,380.04342762020883,3837154.276202088,55.0
+Reference,City feeder trip,Tie + Feeder + PV15 + Battery,346.85306757395443,3505283.8660995904,70.0
+Reference,City feeder trip,Tie + Feeder + PV30,304.3238268137048,3077678.3063612483,70.0
+Reference,City feeder trip,Tie + Feeder + PV30 + Battery,248.3338490094577,2520114.4800723814,85.0
+Reference,Low wind,None,257.75588981494906,2601621.4319852497,0.0
+Reference,Low wind,Battery,202.43862307119173,2050223.9184091114,15.0
+Reference,Low wind,PV15,254.26183270606504,2564199.162399483,15.0
+Reference,Low wind,PV15 + Battery,198.9445659623077,2010180.3528542505,30.0
+Reference,Low wind,PV30,251.45896725455185,2535274.665664617,30.0
+Reference,Low wind,PV30 + Battery,196.14170051079452,1981516.0989196675,45.0
+Reference,Low wind,Feeder,257.75588981494906,2601621.4319852497,10.0
+Reference,Low wind,Feeder + Battery,202.43862307119173,2050223.9184091114,25.0
+Reference,Low wind,Feeder + PV15,254.26183270606504,2564199.162399483,25.0
+Reference,Low wind,Feeder + PV15 + Battery,198.9445659623077,2010180.3528542505,40.0
+Reference,Low wind,Feeder + PV30,251.45896725455185,2535274.665664617,40.0
+Reference,Low wind,Feeder + PV30 + Battery,196.14170051079452,1981516.0989196675,55.0
+Reference,Low wind,Tie,257.75588981494906,2602958.5377904177,30.0
+Reference,Low wind,Tie + Battery,202.43862307119173,2052053.8782893387,45.0
+Reference,Low wind,Tie + PV15,254.26183270606504,2564298.1974510755,45.0
+Reference,Low wind,Tie + PV15 + Battery,198.9445659623077,2010279.387905843,60.0
+Reference,Low wind,Tie + PV30,251.45896725455185,2535274.665664617,60.0
+Reference,Low wind,Tie + PV30 + Battery,196.14170051079452,1981516.0989196673,75.0
+Reference,Low wind,Tie + Feeder,257.75588981494906,2602958.5377904177,40.0
+Reference,Low wind,Tie + Feeder + Battery,202.43862307119173,2052053.8782893387,55.0
+Reference,Low wind,Tie + Feeder + PV15,254.26183270606504,2564298.1974510755,55.0
+Reference,Low wind,Tie + Feeder + PV15 + Battery,198.9445659623077,2010279.387905843,70.0
+Reference,Low wind,Tie + Feeder + PV30,251.45896725455185,2535274.665664617,70.0
+Reference,Low wind,Tie + Feeder + PV30 + Battery,196.14170051079452,1981516.0989196673,85.0
+Reference,Intertie trip + low wind,None,1240.5519637245668,12442239.637245668,0.0
+Reference,Intertie trip + low wind,Battery,1207.3616036783123,12110369.22714317,15.0
+Reference,Intertie trip + low wind,PV15,1138.0092832027772,11416812.832027772,15.0
+Reference,Intertie trip + low wind,PV15 + Battery,1104.8189231565227,11084942.421925275,30.0
+Reference,Intertie trip + low wind,PV30,1035.4666026809878,10391386.026809877,30.0
+Reference,Intertie trip + low wind,PV30 + Battery,1002.2762426347333,10059515.616707379,45.0
+Reference,Intertie trip + low wind,Feeder,1240.5519637245668,12442239.637245668,10.0
+Reference,Intertie trip + low wind,Feeder + Battery,1207.3616036783123,12110369.22714317,25.0
+Reference,Intertie trip + low wind,Feeder + PV15,1138.0092832027772,11416812.832027772,25.0
+Reference,Intertie trip + low wind,Feeder + PV15 + Battery,1104.8189231565227,11084942.421925275,40.0
+Reference,Intertie trip + low wind,Feeder + PV30,1035.4666026809878,10391386.026809877,40.0
+Reference,Intertie trip + low wind,Feeder + PV30 + Battery,1002.2762426347333,10059515.616707379,55.0
+Reference,Intertie trip + low wind,Tie,439.83836686554355,4435103.668655436,30.0
+Reference,Intertie trip + low wind,Tie + Battery,406.6480068192892,4103233.258552938,45.0
+Reference,Intertie trip + low wind,Tie + PV15,351.95530969765684,3555027.028991487,45.0
+Reference,Intertie trip + low wind,Tie + PV15 + Battery,306.3042698005851,3099808.3490457474,60.0
+Reference,Intertie trip + low wind,Tie + PV30,323.4113957862507,3263298.1622024146,60.0
+Reference,Intertie trip + low wind,Tie + PV30 + Battery,249.8907228577486,2532197.817391675,75.0
+Reference,Intertie trip + low wind,Tie + Feeder,439.83836686554355,4435103.668655436,40.0
+Reference,Intertie trip + low wind,Tie + Feeder + Battery,406.6480068192892,4103233.258552938,55.0
+Reference,Intertie trip + low wind,Tie + Feeder + PV15,351.95530969765684,3555027.028991487,55.0
+Reference,Intertie trip + low wind,Tie + Feeder + PV15 + Battery,306.3042698005851,3099808.3490457474,70.0
+Reference,Intertie trip + low wind,Tie + Feeder + PV30,323.4113957862507,3263298.1622024146,70.0
+Reference,Intertie trip + low wind,Tie + Feeder + PV30 + Battery,249.8907228577486,2532197.817391675,85.0
+Reference,Both interties fail,None,1240.5519637245668,12442239.637245668,0.0
+Reference,Both interties fail,Battery,1207.3616036783123,12110369.22714317,15.0
+Reference,Both interties fail,PV15,1138.0092832027772,11416812.832027772,15.0
+Reference,Both interties fail,PV15 + Battery,1104.8189231565227,11084942.421925275,30.0
+Reference,Both interties fail,PV30,1035.4666026809878,10391386.026809877,30.0
+Reference,Both interties fail,PV30 + Battery,1002.2762426347333,10059515.616707379,45.0
+Reference,Both interties fail,Feeder,1240.5519637245668,12442239.637245668,10.0
+Reference,Both interties fail,Feeder + Battery,1207.3616036783123,12110369.22714317,25.0
+Reference,Both interties fail,Feeder + PV15,1138.0092832027772,11416812.832027772,25.0
+Reference,Both interties fail,Feeder + PV15 + Battery,1104.8189231565227,11084942.421925275,40.0
+Reference,Both interties fail,Feeder + PV30,1035.4666026809878,10391386.026809877,40.0
+Reference,Both interties fail,Feeder + PV30 + Battery,1002.2762426347333,10059515.616707379,55.0
+Reference,Both interties fail,Tie,1240.5519637245668,12442239.637245668,30.0
+Reference,Both interties fail,Tie + Battery,1207.3616036783123,12110369.22714317,45.0
+Reference,Both interties fail,Tie + PV15,1138.0092832027772,11416812.832027772,45.0
+Reference,Both interties fail,Tie + PV15 + Battery,1104.8189231565227,11084942.421925275,60.0
+Reference,Both interties fail,Tie + PV30,1035.4666026809878,10391386.026809877,60.0
+Reference,Both interties fail,Tie + PV30 + Battery,1002.2762426347333,10059515.616707379,75.0
+Reference,Both interties fail,Tie + Feeder,1240.5519637245668,12442239.637245668,40.0
+Reference,Both interties fail,Tie + Feeder + Battery,1207.3616036783123,12110369.22714317,55.0
+Reference,Both interties fail,Tie + Feeder + PV15,1138.0092832027772,11416812.832027772,55.0
+Reference,Both interties fail,Tie + Feeder + PV15 + Battery,1104.8189231565227,11084942.421925275,70.0
+Reference,Both interties fail,Tie + Feeder + PV30,1035.4666026809878,10391386.026809877,70.0
+Reference,Both interties fail,Tie + Feeder + PV30 + Battery,1002.2762426347333,10059515.616707379,85.0
+Reference,Heat stress,None,665.5033297703981,6691753.29770398,0.0
+Reference,Heat stress,Battery,632.3129697241436,6359882.887601482,15.0
+Reference,Heat stress,PV15,562.9606492486084,5666326.492486085,15.0
+Reference,Heat stress,PV15 + Battery,529.770289202354,5334456.082383587,30.0
+Reference,Heat stress,PV30,460.6859350767023,4643556.573627283,30.0
+Reference,Heat stress,PV30 + Battery,427.26780363304704,4309431.454461914,45.0
+Reference,Heat stress,Feeder,329.50332977039795,3331753.2977039795,10.0
+Reference,Heat stress,Feeder + Battery,296.31296972414356,2999882.8876014818,25.0
+Reference,Heat stress,Feeder + PV15,229.1187976716632,2327724.534100672,25.0
+Reference,Heat stress,Feeder + PV15 + Battery,194.09401146581226,1977695.1394443284,40.0
+Reference,Heat stress,Feeder + PV30,194.2046180921156,1972834.3157251058,40.0
+Reference,Heat stress,Feeder + PV30 + Battery,133.09134625858232,1364555.0018403344,55.0
+Reference,Heat stress,Tie,139.39040385592602,1429093.192562791,30.0
+Reference,Heat stress,Tie + Battery,95.72829188850756,993562.9101926901,45.0
+Reference,Heat stress,Tie + PV15,114.53117479060262,1173897.8085357572,45.0
+Reference,Heat stress,Tie + PV15 + Battery,59.21390804684529,622993.149034678,60.0
+Reference,Heat stress,Tie + PV30,105.84537319084143,1082409.5464411606,60.0
+Reference,Heat stress,Tie + PV30 + Battery,50.528106447084106,528338.8819993557,75.0
+Reference,Heat stress,Tie + Feeder,139.39040385592602,1429093.192562791,40.0
+Reference,Heat stress,Tie + Feeder + Battery,95.72829188850756,993562.9101926901,55.0
+Reference,Heat stress,Tie + Feeder + PV15,114.53117479060262,1173897.8085357572,55.0
+Reference,Heat stress,Tie + Feeder + PV15 + Battery,59.21390804684529,622993.149034678,70.0
+Reference,Heat stress,Tie + Feeder + PV30,105.84537319084143,1082409.5464411606,70.0
+Reference,Heat stress,Tie + Feeder + PV30 + Battery,50.528106447084106,528338.8819993557,85.0
+Wind at 30%,Low wind,None,586.2148145354099,5898868.145354099,0.0
+Wind at 30%,Low wind,Battery,553.0244544891555,5566997.735251601,15.0
+Wind at 30%,Low wind,PV15,511.8446949157304,5152772.281480624,15.0
+Wind at 30%,Low wind,PV15 + Battery,454.70765810268244,4583853.718063638,30.0
+Wind at 30%,Low wind,PV30,487.7415799093354,4905661.79622687,30.0
+Wind at 30%,Low wind,PV30 + Battery,414.7527438505795,4179238.244197616,45.0
+Wind at 30%,Low wind,Feeder,586.2148145354099,5898868.145354099,10.0
+Wind at 30%,Low wind,Feeder + Battery,553.0244544891555,5566997.735251601,25.0
+Wind at 30%,Low wind,Feeder + PV15,511.8446949157304,5152772.281480624,25.0
+Wind at 30%,Low wind,Feeder + PV15 + Battery,454.70765810268244,4583853.718063638,40.0
+Wind at 30%,Low wind,Feeder + PV30,487.7415799093354,4905661.79622687,40.0
+Wind at 30%,Low wind,Feeder + PV30 + Battery,414.7527438505795,4179238.244197616,55.0
+Wind at 30%,Low wind,Tie,586.2148145354099,5898868.145354099,30.0
+Wind at 30%,Low wind,Tie + Battery,553.0244544891555,5566997.735251601,45.0
+Wind at 30%,Low wind,Tie + PV15,511.8446949157303,5152772.281480624,45.0
+Wind at 30%,Low wind,Tie + PV15 + Battery,454.7076581026824,4583853.718063638,60.0
+Wind at 30%,Low wind,Tie + PV30,487.7415799093353,4905661.79622687,60.0
+Wind at 30%,Low wind,Tie + PV30 + Battery,414.75274385057946,4179238.244197616,75.0
+Wind at 30%,Low wind,Tie + Feeder,586.2148145354099,5898868.145354099,40.0
+Wind at 30%,Low wind,Tie + Feeder + Battery,553.0244544891555,5566997.735251601,55.0
+Wind at 30%,Low wind,Tie + Feeder + PV15,511.8446949157303,5152772.281480624,55.0
+Wind at 30%,Low wind,Tie + Feeder + PV15 + Battery,454.7076581026824,4583853.718063638,70.0
+Wind at 30%,Low wind,Tie + Feeder + PV30,487.7415799093353,4905661.79622687,70.0
+Wind at 30%,Low wind,Tie + Feeder + PV30 + Battery,414.75274385057946,4179238.244197616,85.0
+Wind at 30%,Intertie trip + low wind,None,1240.5519637245668,12442239.637245668,0.0
+Wind at 30%,Intertie trip + low wind,Battery,1207.3616036783123,12110369.22714317,15.0
+Wind at 30%,Intertie trip + low wind,PV15,1138.0092832027772,11416812.832027772,15.0
+Wind at 30%,Intertie trip + low wind,PV15 + Battery,1104.8189231565227,11084942.421925275,30.0
+Wind at 30%,Intertie trip + low wind,PV30,1035.4666026809878,10391386.026809877,30.0
+Wind at 30%,Intertie trip + low wind,PV30 + Battery,1002.2762426347333,10059515.616707379,45.0
+Wind at 30%,Intertie trip + low wind,Feeder,1240.5519637245668,12442239.637245668,10.0
+Wind at 30%,Intertie trip + low wind,Feeder + Battery,1207.3616036783123,12110369.22714317,25.0
+Wind at 30%,Intertie trip + low wind,Feeder + PV15,1138.0092832027772,11416812.832027772,25.0
+Wind at 30%,Intertie trip + low wind,Feeder + PV15 + Battery,1104.8189231565227,11084942.421925275,40.0
+Wind at 30%,Intertie trip + low wind,Feeder + PV30,1035.4666026809878,10391386.026809877,40.0
+Wind at 30%,Intertie trip + low wind,Feeder + PV30 + Battery,1002.2762426347333,10059515.616707379,55.0
+Wind at 30%,Intertie trip + low wind,Tie,604.7003878583745,6083723.878583744,30.0
+Wind at 30%,Intertie trip + low wind,Tie + Battery,571.5100278121201,5751853.468481246,45.0
+Wind at 30%,Intertie trip + low wind,Tie + PV15,516.8173306904878,5203647.238919796,45.0
+Wind at 30%,Intertie trip + low wind,Tie + PV15 + Battery,471.166290793416,4748428.5589740565,60.0
+Wind at 30%,Intertie trip + low wind,Tie + PV30,488.2734167790816,4911918.372130724,60.0
+Wind at 30%,Intertie trip + low wind,Tie + PV30 + Battery,414.7527438505795,4180818.027319984,75.0
+Wind at 30%,Intertie trip + low wind,Tie + Feeder,604.7003878583745,6083723.878583744,40.0
+Wind at 30%,Intertie trip + low wind,Tie + Feeder + Battery,571.5100278121201,5751853.468481246,55.0
+Wind at 30%,Intertie trip + low wind,Tie + Feeder + PV15,516.8173306904878,5203647.238919796,55.0
+Wind at 30%,Intertie trip + low wind,Tie + Feeder + PV15 + Battery,471.166290793416,4748428.5589740565,70.0
+Wind at 30%,Intertie trip + low wind,Tie + Feeder + PV30,488.2734167790816,4911918.372130724,70.0
+Wind at 30%,Intertie trip + low wind,Tie + Feeder + PV30 + Battery,414.7527438505795,4180818.027319984,85.0
+Wind at 65%,Low wind,None,51.302885941484774,527146.3190867164,0.0
+Wind at 65%,Low wind,Battery,0.0,13831.554570419254,15.0
+Wind at 65%,Low wind,PV15,51.302885941484774,527146.3190867164,15.0
+Wind at 65%,Low wind,PV15 + Battery,0.0,13831.554570419254,30.0
+Wind at 65%,Low wind,PV30,51.302885941484774,527146.3190867164,30.0
+Wind at 65%,Low wind,PV30 + Battery,0.0,13831.554570419254,45.0
+Wind at 65%,Low wind,Feeder,51.302885941484774,527146.3190867164,10.0
+Wind at 65%,Low wind,Feeder + Battery,0.0,13831.554570419254,25.0
+Wind at 65%,Low wind,Feeder + PV15,51.302885941484774,527146.3190867164,25.0
+Wind at 65%,Low wind,Feeder + PV15 + Battery,0.0,13831.554570419254,40.0
+Wind at 65%,Low wind,Feeder + PV30,51.302885941484774,527146.3190867164,40.0
+Wind at 65%,Low wind,Feeder + PV30 + Battery,0.0,13831.554570419254,55.0
+Wind at 65%,Low wind,Tie,54.05913427025606,562092.464455328,30.0
+Wind at 65%,Low wind,Tie + Battery,0.0,23642.058309437827,45.0
+Wind at 65%,Low wind,Tie + PV15,54.05913427025606,558357.8198841339,45.0
+Wind at 65%,Low wind,Tie + PV15 + Battery,0.0,17392.194457980382,60.0
+Wind at 65%,Low wind,Tie + PV30,54.05913427025605,557388.039978286,60.0
+Wind at 65%,Low wind,Tie + PV30 + Battery,0.0,16422.414552132628,75.0
+Wind at 65%,Low wind,Tie + Feeder,54.05913427025606,562092.464455328,40.0
+Wind at 65%,Low wind,Tie + Feeder + Battery,0.0,23642.058309437827,55.0
+Wind at 65%,Low wind,Tie + Feeder + PV15,54.05913427025606,558357.8198841339,55.0
+Wind at 65%,Low wind,Tie + Feeder + PV15 + Battery,0.0,17392.194457980382,70.0
+Wind at 65%,Low wind,Tie + Feeder + PV30,54.05913427025605,557388.039978286,70.0
+Wind at 65%,Low wind,Tie + Feeder + PV30 + Battery,0.0,16422.414552132628,85.0
+Wind at 65%,Intertie trip + low wind,None,1240.5519637245668,12442239.637245668,0.0
+Wind at 65%,Intertie trip + low wind,Battery,1207.3616036783123,12110369.22714317,15.0
+Wind at 65%,Intertie trip + low wind,PV15,1138.0092832027772,11416812.832027772,15.0
+Wind at 65%,Intertie trip + low wind,PV15 + Battery,1104.8189231565227,11084942.421925275,30.0
+Wind at 65%,Intertie trip + low wind,PV30,1035.4666026809878,10391386.026809877,30.0
+Wind at 65%,Intertie trip + low wind,PV30 + Battery,1002.2762426347333,10059515.616707379,45.0
+Wind at 65%,Intertie trip + low wind,Feeder,1240.5519637245668,12442239.637245668,10.0
+Wind at 65%,Intertie trip + low wind,Feeder + Battery,1207.3616036783123,12110369.22714317,25.0
+Wind at 65%,Intertie trip + low wind,Feeder + PV15,1138.0092832027772,11416812.832027772,25.0
+Wind at 65%,Intertie trip + low wind,Feeder + PV15 + Battery,1104.8189231565227,11084942.421925275,40.0
+Wind at 65%,Intertie trip + low wind,Feeder + PV30,1035.4666026809878,10391386.026809877,40.0
+Wind at 65%,Intertie trip + low wind,Feeder + PV30 + Battery,1002.2762426347333,10059515.616707379,55.0
+Wind at 65%,Intertie trip + low wind,Tie,400.55196372456675,4042239.637245667,30.0
+Wind at 65%,Intertie trip + low wind,Tie + Battery,367.36160367831235,3710369.2271431694,45.0
+Wind at 65%,Intertie trip + low wind,Tie + PV15,312.66890655668004,3162162.997581719,45.0
+Wind at 65%,Intertie trip + low wind,Tie + PV15 + Battery,267.0178666596082,2706944.3176359795,60.0
+Wind at 65%,Intertie trip + low wind,Tie + PV30,284.12499264527384,2870434.130792646,60.0
+Wind at 65%,Intertie trip + low wind,Tie + PV30 + Battery,210.60431971677178,2139333.7859819066,75.0
+Wind at 65%,Intertie trip + low wind,Tie + Feeder,400.55196372456675,4042239.637245667,40.0
+Wind at 65%,Intertie trip + low wind,Tie + Feeder + Battery,367.36160367831235,3710369.2271431694,55.0
+Wind at 65%,Intertie trip + low wind,Tie + Feeder + PV15,312.66890655668004,3162162.997581719,55.0
+Wind at 65%,Intertie trip + low wind,Tie + Feeder + PV15 + Battery,267.0178666596082,2706944.3176359795,70.0
+Wind at 65%,Intertie trip + low wind,Tie + Feeder + PV30,284.12499264527384,2870434.130792646,70.0
+Wind at 65%,Intertie trip + low wind,Tie + Feeder + PV30 + Battery,210.60431971677178,2139333.7859819066,85.0

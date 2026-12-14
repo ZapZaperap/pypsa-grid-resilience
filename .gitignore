@@ -1,0 +1,30 @@
+# Python bytecode and tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments
+.venv/
+venv/
+.env
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Generated research outputs
+/single_outage/results/*
+!/single_outage/results/.gitkeep
+/single_outage/figures/*
+!/single_outage/figures/.gitkeep
+/uncertainty_planning/results/
+/uncertainty_planning/figures/
+/continuous_planning/results/
+/continuous_planning/figures/
+/mixed_integer_planning/results/
+/mixed_integer_planning/figures/

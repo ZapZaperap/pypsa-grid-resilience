@@ -1,0 +1,365 @@
+case,policy,objective,event,ens_mwh,weight
+Reference,Always closed,expected,Normal,0.0,0.2
+Reference,Always closed,expected,Intertie trip,269.06878061118437,0.25
+Reference,Always closed,expected,City feeder trip,345.5909109592719,0.15
+Reference,Always closed,expected,Low wind,210.7963520434473,0.15
+Reference,Always closed,expected,Intertie trip + low wind,308.35518375216117,0.1
+Reference,Always closed,expected,Both interties fail,1103.5567665418403,0.05
+Reference,Always closed,expected,Heat stress,70.50301216739302,0.1
+Reference,Always closed,worst,Normal,0.0,0.2
+Reference,Always closed,worst,Intertie trip,876.3574440061495,0.25
+Reference,Always closed,worst,City feeder trip,946.5962805621032,0.15
+Reference,Always closed,worst,Low wind,251.45896825455188,0.15
+Reference,Always closed,worst,Intertie trip + low wind,876.3574440061495,0.1
+Reference,Always closed,worst,Both interties fail,876.3574440061495,0.05
+Reference,Always closed,worst,Heat stress,394.3369696148542,0.1
+Reference,Normally open,expected,Normal,0.0,0.2
+Reference,Normally open,expected,Intertie trip,269.92588681712556,0.25
+Reference,Normally open,expected,City feeder trip,342.6188294592935,0.15
+Reference,Normally open,expected,Low wind,211.31706319698233,0.15
+Reference,Normally open,expected,Intertie trip + low wind,309.21228995810236,0.1
+Reference,Normally open,expected,Both interties fail,1100.5846850418618,0.05
+Reference,Normally open,expected,Heat stress,525.5360510876932,0.1
+Reference,Normally open,worst,Normal,0.0,0.2
+Reference,Normally open,worst,Intertie trip,876.3574440061496,0.25
+Reference,Normally open,worst,City feeder trip,946.5962805621033,0.15
+Reference,Normally open,worst,Low wind,251.45896825455188,0.15
+Reference,Normally open,worst,Intertie trip + low wind,876.3574440061496,0.1
+Reference,Normally open,worst,Both interties fail,876.3574440061496,0.05
+Reference,Normally open,worst,Heat stress,394.33696961485424,0.1
+Budget 30M,Always closed,expected,Normal,2.9824341355959616,0.2
+Budget 30M,Always closed,expected,Intertie trip,400.55196372456675,0.25
+Budget 30M,Always closed,expected,City feeder trip,482.58610814199835,0.15
+Budget 30M,Always closed,expected,Low wind,257.75589081494905,0.15
+Budget 30M,Always closed,expected,Intertie trip + low wind,439.83836786554366,0.1
+Budget 30M,Always closed,expected,Both interties fail,1240.5519637245668,0.05
+Budget 30M,Always closed,expected,Heat stress,139.39040485592608,0.1
+Budget 30M,Always closed,worst,Normal,0.0,0.2
+Budget 30M,Always closed,worst,Intertie trip,1035.4666036809876,0.25
+Budget 30M,Always closed,worst,City feeder trip,1117.5007480984193,0.15
+Budget 30M,Always closed,worst,Low wind,251.45896825455188,0.15
+Budget 30M,Always closed,worst,Intertie trip + low wind,1035.4666036809876,0.1
+Budget 30M,Always closed,worst,Both interties fail,1035.4666036809876,0.05
+Budget 30M,Always closed,worst,Heat stress,460.68593594953575,0.1
+Budget 30M,Normally open,expected,Normal,0.0,0.2
+Budget 30M,Normally open,expected,Intertie trip,400.55196372456675,0.25
+Budget 30M,Normally open,expected,City feeder trip,482.58610814199835,0.15
+Budget 30M,Normally open,expected,Low wind,257.7558908149491,0.15
+Budget 30M,Normally open,expected,Intertie trip + low wind,439.83836786554355,0.1
+Budget 30M,Normally open,expected,Both interties fail,1240.5519637245668,0.05
+Budget 30M,Normally open,expected,Heat stress,665.5033297703981,0.1
+Budget 30M,Normally open,worst,Normal,0.0,0.2
+Budget 30M,Normally open,worst,Intertie trip,1035.4666036809876,0.25
+Budget 30M,Normally open,worst,City feeder trip,1117.5007480984193,0.15
+Budget 30M,Normally open,worst,Low wind,251.45896825455188,0.15
+Budget 30M,Normally open,worst,Intertie trip + low wind,1035.4666036809876,0.1
+Budget 30M,Normally open,worst,Both interties fail,1035.4666036809876,0.05
+Budget 30M,Normally open,worst,Heat stress,460.68593594953575,0.1
+Budget 45M,Always closed,expected,Normal,0.07184383041105846,0.2
+Budget 45M,Always closed,expected,Intertie trip,311.7604630201098,0.25
+Budget 45M,Always closed,expected,City feeder trip,392.6265194171173,0.15
+Budget 45M,Always closed,expected,Low wind,238.38476398893835,0.15
+Budget 45M,Always closed,expected,Intertie trip + low wind,351.0468661610866,0.1
+Budget 45M,Always closed,expected,Both interties fail,1150.5923749996857,0.05
+Budget 45M,Always closed,expected,Heat stress,101.08325427436742,0.1
+Budget 45M,Always closed,worst,Normal,0.0,0.2
+Budget 45M,Always closed,worst,Intertie trip,932.9239231591985,0.25
+Budget 45M,Always closed,worst,City feeder trip,1014.9580675766299,0.15
+Budget 45M,Always closed,worst,Low wind,251.45896825455188,0.15
+Budget 45M,Always closed,worst,Intertie trip + low wind,932.9239231591985,0.1
+Budget 45M,Always closed,worst,Both interties fail,932.9239231591985,0.05
+Budget 45M,Always closed,worst,Heat stress,411.7174882603505,0.1
+Budget 45M,Normally open,expected,Normal,0.0,0.2
+Budget 45M,Normally open,expected,Intertie trip,312.47859770745777,0.25
+Budget 45M,Normally open,expected,City feeder trip,380.46867665176853,0.15
+Budget 45M,Normally open,expected,Low wind,253.69983904090125,0.15
+Budget 45M,Normally open,expected,Intertie trip + low wind,351.7650008484336,0.1
+Budget 45M,Normally open,expected,Both interties fail,1138.434532234337,0.05
+Budget 45M,Normally open,expected,Heat stress,563.3858982801682,0.1
+Budget 45M,Normally open,worst,Normal,0.0,0.2
+Budget 45M,Normally open,worst,Intertie trip,932.9239231591985,0.25
+Budget 45M,Normally open,worst,City feeder trip,1014.9580675766299,0.15
+Budget 45M,Normally open,worst,Low wind,251.45896825455188,0.15
+Budget 45M,Normally open,worst,Intertie trip + low wind,932.9239231591985,0.1
+Budget 45M,Normally open,worst,Both interties fail,932.9239231591985,0.05
+Budget 45M,Normally open,worst,Heat stress,411.7174882603505,0.1
+Budget 70M,Always closed,expected,Normal,0.0,0.2
+Budget 70M,Always closed,expected,Intertie trip,205.95895234778592,0.25
+Budget 70M,Always closed,expected,City feeder trip,276.91908932643025,0.15
+Budget 70M,Always closed,expected,Low wind,172.65318689347748,0.15
+Budget 70M,Always closed,expected,Intertie trip + low wind,245.24535548876227,0.1
+Budget 70M,Always closed,expected,Both interties fail,1034.4420390703897,0.05
+Budget 70M,Always closed,expected,Heat stress,29.253264111594746,0.1
+Budget 70M,Always closed,worst,Normal,0.0,0.2
+Budget 70M,Always closed,worst,Intertie trip,824.9312593325456,0.25
+Budget 70M,Always closed,worst,City feeder trip,862.210592649634,0.15
+Budget 70M,Always closed,worst,Low wind,244.98916149813797,0.15
+Budget 70M,Always closed,worst,Intertie trip + low wind,824.9312593325456,0.1
+Budget 70M,Always closed,worst,Both interties fail,824.9312593325456,0.05
+Budget 70M,Always closed,worst,Heat stress,372.1077184227622,0.1
+Budget 70M,Normally open,expected,Normal,0.0,0.2
+Budget 70M,Normally open,expected,Intertie trip,208.46448399574612,0.25
+Budget 70M,Normally open,expected,City feeder trip,278.01656984975426,0.15
+Budget 70M,Normally open,expected,Low wind,159.43822304858264,0.15
+Budget 70M,Normally open,expected,Intertie trip + low wind,247.75088713672227,0.1
+Budget 70M,Normally open,expected,Both interties fail,1035.9228968742802,0.05
+Budget 70M,Normally open,expected,Heat stress,460.8742629201115,0.1
+Budget 70M,Normally open,worst,Normal,0.0,0.2
+Budget 70M,Normally open,worst,Intertie trip,824.9312593325456,0.25
+Budget 70M,Normally open,worst,City feeder trip,862.2105926496342,0.15
+Budget 70M,Normally open,worst,Low wind,244.98916149813812,0.15
+Budget 70M,Normally open,worst,Intertie trip + low wind,824.9312593325456,0.1
+Budget 70M,Normally open,worst,Both interties fail,824.9312593325456,0.05
+Budget 70M,Normally open,worst,Heat stress,372.1077184227624,0.1
+Budget 85M,Always closed,expected,Normal,0.0,0.2
+Budget 85M,Always closed,expected,Intertie trip,146.85137504138936,0.25
+Budget 85M,Always closed,expected,City feeder trip,215.97557401221445,0.15
+Budget 85M,Always closed,expected,Low wind,108.90930636591284,0.15
+Budget 85M,Always closed,expected,Intertie trip + low wind,186.1377781823657,0.1
+Budget 85M,Always closed,expected,Both interties fail,971.8621861580084,0.05
+Budget 85M,Always closed,expected,Heat stress,15.545466757393777,0.1
+Budget 85M,Always closed,worst,Normal,1e-06,0.2
+Budget 85M,Always closed,worst,Intertie trip,768.4625548505707,0.25
+Budget 85M,Always closed,worst,City feeder trip,796.1266887740958,0.15
+Budget 85M,Always closed,worst,Low wind,220.71941290199976,0.15
+Budget 85M,Always closed,worst,Intertie trip + low wind,768.4625548505705,0.1
+Budget 85M,Always closed,worst,Both interties fail,768.4625548505707,0.05
+Budget 85M,Always closed,worst,Heat stress,331.0395897458504,0.1
+Budget 85M,Normally open,expected,Normal,0.0,0.2
+Budget 85M,Normally open,expected,Intertie trip,146.95942310042537,0.25
+Budget 85M,Normally open,expected,City feeder trip,214.89013292753623,0.15
+Budget 85M,Normally open,expected,Low wind,110.49816211312549,0.15
+Budget 85M,Normally open,expected,Intertie trip + low wind,186.24582624140368,0.1
+Budget 85M,Normally open,expected,Both interties fail,970.5846257650012,0.05
+Budget 85M,Normally open,expected,Heat stress,395.53599181083246,0.1
+Budget 85M,Normally open,worst,Normal,1e-06,0.2
+Budget 85M,Normally open,worst,Intertie trip,768.4625548505707,0.25
+Budget 85M,Normally open,worst,City feeder trip,796.1266887740958,0.15
+Budget 85M,Normally open,worst,Low wind,220.7194129019997,0.15
+Budget 85M,Normally open,worst,Intertie trip + low wind,768.4625548505705,0.1
+Budget 85M,Normally open,worst,Both interties fail,768.4625548505707,0.05
+Budget 85M,Normally open,worst,Heat stress,331.03958974585044,0.1
+Common-mode weight 20%,Always closed,expected,Normal,0.0,0.168421052631579
+Common-mode weight 20%,Always closed,expected,Intertie trip,269.2699541651357,0.2105263157894737
+Common-mode weight 20%,Always closed,expected,City feeder trip,341.68320069646336,0.12631578947368421
+Common-mode weight 20%,Always closed,expected,Low wind,215.35379996752698,0.12631578947368421
+Common-mode weight 20%,Always closed,expected,Intertie trip + low wind,308.55635730611255,0.0842105263157895
+Common-mode weight 20%,Always closed,expected,Both interties fail,1099.6490562790316,0.2
+Common-mode weight 20%,Always closed,expected,Heat stress,74.61410485135238,0.0842105263157895
+Common-mode weight 20%,Always closed,worst,Normal,0.0,0.168421052631579
+Common-mode weight 20%,Always closed,worst,Intertie trip,876.3574440061495,0.2105263157894737
+Common-mode weight 20%,Always closed,worst,City feeder trip,946.5962805621032,0.12631578947368421
+Common-mode weight 20%,Always closed,worst,Low wind,251.45896825455188,0.12631578947368421
+Common-mode weight 20%,Always closed,worst,Intertie trip + low wind,876.3574440061495,0.0842105263157895
+Common-mode weight 20%,Always closed,worst,Both interties fail,876.3574440061495,0.2
+Common-mode weight 20%,Always closed,worst,Heat stress,394.3369696148542,0.0842105263157895
+Common-mode weight 20%,Normally open,expected,Normal,0.0,0.168421052631579
+Common-mode weight 20%,Normally open,expected,Intertie trip,275.171318594221,0.2105263157894737
+Common-mode weight 20%,Normally open,expected,City feeder trip,326.6129109280216,0.12631578947368421
+Common-mode weight 20%,Normally open,expected,Low wind,236.7207554873606,0.12631578947368421
+Common-mode weight 20%,Normally open,expected,Intertie trip + low wind,314.4577217351989,0.0842105263157895
+Common-mode weight 20%,Normally open,expected,Both interties fail,1084.5634622568446,0.2
+Common-mode weight 20%,Normally open,expected,Heat stress,509.51482830267577,0.0842105263157895
+Common-mode weight 20%,Normally open,worst,Normal,0.0,0.168421052631579
+Common-mode weight 20%,Normally open,worst,Intertie trip,876.3574440061496,0.2105263157894737
+Common-mode weight 20%,Normally open,worst,City feeder trip,946.5962805621033,0.12631578947368421
+Common-mode weight 20%,Normally open,worst,Low wind,251.45896825455188,0.12631578947368421
+Common-mode weight 20%,Normally open,worst,Intertie trip + low wind,876.3574440061496,0.0842105263157895
+Common-mode weight 20%,Normally open,worst,Both interties fail,876.3574440061496,0.2
+Common-mode weight 20%,Normally open,worst,Heat stress,394.33696961485424,0.0842105263157895
+Common-mode weight 50%,Always closed,expected,Normal,2.9824331355959535,0.10526315789473685
+Common-mode weight 50%,Always closed,expected,Intertie trip,290.54327085108315,0.13157894736842105
+Common-mode weight 50%,Always closed,expected,City feeder trip,319.4326268772291,0.07894736842105263
+Common-mode weight 50%,Always closed,expected,Low wind,251.93246135796875,0.07894736842105263
+Common-mode weight 50%,Always closed,expected,Intertie trip + low wind,329.82967399205995,0.052631578947368425
+Common-mode weight 50%,Always closed,expected,Both interties fail,1069.647497885324,0.5
+Common-mode weight 50%,Always closed,expected,Heat stress,107.70180355421627,0.052631578947368425
+Common-mode weight 50%,Always closed,worst,Normal,0.0,0.10526315789473685
+Common-mode weight 50%,Always closed,worst,Intertie trip,876.3574440061495,0.13157894736842105
+Common-mode weight 50%,Always closed,worst,City feeder trip,946.5962805621032,0.07894736842105263
+Common-mode weight 50%,Always closed,worst,Low wind,251.45896825455188,0.07894736842105263
+Common-mode weight 50%,Always closed,worst,Intertie trip + low wind,876.3574440061495,0.052631578947368425
+Common-mode weight 50%,Always closed,worst,Both interties fail,876.3574440061495,0.5
+Common-mode weight 50%,Always closed,worst,Heat stress,394.3369696148542,0.052631578947368425
+Common-mode weight 50%,Normally open,expected,Normal,0.0,0.10526315789473685
+Common-mode weight 50%,Normally open,expected,Intertie trip,290.54327082240775,0.13157894736842105
+Common-mode weight 50%,Normally open,expected,City feeder trip,319.432626814086,0.07894736842105263
+Common-mode weight 50%,Normally open,expected,Low wind,251.93246135366795,0.07894736842105263
+Common-mode weight 50%,Normally open,expected,Intertie trip + low wind,329.82967396338455,0.052631578947368425
+Common-mode weight 50%,Normally open,expected,Both interties fail,1069.6474977590378,0.5
+Common-mode weight 50%,Normally open,expected,Heat stress,494.598863804869,0.052631578947368425
+Common-mode weight 50%,Normally open,worst,Normal,0.0,0.10526315789473685
+Common-mode weight 50%,Normally open,worst,Intertie trip,876.3574440061496,0.13157894736842105
+Common-mode weight 50%,Normally open,worst,City feeder trip,946.5962805621033,0.07894736842105263
+Common-mode weight 50%,Normally open,worst,Low wind,251.45896825455188,0.07894736842105263
+Common-mode weight 50%,Normally open,worst,Intertie trip + low wind,876.3574440061496,0.052631578947368425
+Common-mode weight 50%,Normally open,worst,Both interties fail,876.3574440061496,0.5
+Common-mode weight 50%,Normally open,worst,Heat stress,394.33696961485424,0.052631578947368425
+Tie cost +25%,Always closed,expected,Normal,0.0,0.2
+Tie cost +25%,Always closed,expected,Intertie trip,300.464768521859,0.25
+Tie cost +25%,Always closed,expected,City feeder trip,379.16377194267534,0.15
+Tie cost +25%,Always closed,expected,Low wind,233.72477609647575,0.15
+Tie cost +25%,Always closed,expected,Intertie trip + low wind,339.75117166283576,0.1
+Tie cost +25%,Always closed,expected,Both interties fail,1137.129627525244,0.05
+Tie cost +25%,Always closed,expected,Heat stress,94.76306083764854,0.1
+Tie cost +25%,Always closed,worst,Normal,0.0,0.2
+Tie cost +25%,Always closed,worst,Intertie trip,876.3574440061495,0.25
+Tie cost +25%,Always closed,worst,City feeder trip,946.5962805621031,0.15
+Tie cost +25%,Always closed,worst,Low wind,251.4589682545506,0.15
+Tie cost +25%,Always closed,worst,Intertie trip + low wind,876.3574440061495,0.1
+Tie cost +25%,Always closed,worst,Both interties fail,876.3574440061495,0.05
+Tie cost +25%,Always closed,worst,Heat stress,394.3369696148542,0.1
+Tie cost +25%,Normally open,expected,Normal,0.0,0.2
+Tie cost +25%,Normally open,expected,Intertie trip,301.34571546640535,0.25
+Tie cost +25%,Normally open,expected,City feeder trip,372.7154193767499,0.15
+Tie cost +25%,Normally open,expected,Low wind,240.77774358253694,0.15
+Tie cost +25%,Normally open,expected,Intertie trip + low wind,340.63211860738164,0.1
+Tie cost +25%,Normally open,expected,Both interties fail,1130.6812749593182,0.05
+Tie cost +25%,Normally open,expected,Heat stress,555.6326410051495,0.1
+Tie cost +25%,Normally open,worst,Normal,0.0,0.2
+Tie cost +25%,Normally open,worst,Intertie trip,876.3574440061496,0.25
+Tie cost +25%,Normally open,worst,City feeder trip,946.5962805621033,0.15
+Tie cost +25%,Normally open,worst,Low wind,251.45896825455188,0.15
+Tie cost +25%,Normally open,worst,Intertie trip + low wind,876.3574440061496,0.1
+Tie cost +25%,Normally open,worst,Both interties fail,876.3574440061496,0.05
+Tie cost +25%,Normally open,worst,Heat stress,394.33696961485424,0.1
+Solar cost +25%,Always closed,expected,Normal,0.0,0.2
+Solar cost +25%,Always closed,expected,Intertie trip,285.2464792568044,0.25
+Solar cost +25%,Always closed,expected,City feeder trip,366.01789780259946,0.15
+Solar cost +25%,Always closed,expected,Low wind,210.7430507730919,0.15
+Solar cost +25%,Always closed,expected,Intertie trip + low wind,324.53288239778124,0.1
+Solar cost +25%,Always closed,expected,Both interties fail,1123.9837533851678,0.05
+Solar cost +25%,Always closed,expected,Heat stress,80.96539971956922,0.1
+Solar cost +25%,Always closed,worst,Normal,0.0,0.2
+Solar cost +25%,Always closed,worst,Intertie trip,939.7601018606508,0.25
+Solar cost +25%,Always closed,worst,City feeder trip,1021.7942462780825,0.15
+Solar cost +25%,Always closed,worst,Low wind,251.45896825455188,0.15
+Solar cost +25%,Always closed,worst,Intertie trip + low wind,939.7601018606508,0.1
+Solar cost +25%,Always closed,worst,Both interties fail,939.7601018606508,0.05
+Solar cost +25%,Always closed,worst,Heat stress,413.71975864460285,0.1
+Solar cost +25%,Normally open,expected,Normal,0.0,0.2
+Solar cost +25%,Normally open,expected,Intertie trip,284.7120097039782,0.25
+Solar cost +25%,Normally open,expected,City feeder trip,364.222587643636,0.15
+Solar cost +25%,Normally open,expected,Low wind,214.46004682563694,0.15
+Solar cost +25%,Normally open,expected,Intertie trip + low wind,323.998412844953,0.1
+Solar cost +25%,Normally open,expected,Both interties fail,1122.1884432262045,0.05
+Solar cost +25%,Normally open,expected,Heat stress,547.1398092720356,0.1
+Solar cost +25%,Normally open,worst,Normal,0.0,0.2
+Solar cost +25%,Normally open,worst,Intertie trip,939.7601018606506,0.25
+Solar cost +25%,Normally open,worst,City feeder trip,1021.7942462780823,0.15
+Solar cost +25%,Normally open,worst,Low wind,251.45896825455188,0.15
+Solar cost +25%,Normally open,worst,Intertie trip + low wind,939.7601018606506,0.1
+Solar cost +25%,Normally open,worst,Both interties fail,939.7601018606506,0.05
+Solar cost +25%,Normally open,worst,Heat stress,413.71975864460285,0.1
+Battery cost +25%,Always closed,expected,Normal,0.0,0.2
+Battery cost +25%,Always closed,expected,Intertie trip,276.2686711875683,0.25
+Battery cost +25%,Always closed,expected,City feeder trip,349.03010033686087,0.15
+Battery cost +25%,Always closed,expected,Low wind,220.6322468464407,0.15
+Battery cost +25%,Always closed,expected,Intertie trip + low wind,315.5550743285451,0.1
+Battery cost +25%,Always closed,expected,Both interties fail,1106.9959559194294,0.05
+Battery cost +25%,Always closed,expected,Heat stress,80.17343691776638,0.1
+Battery cost +25%,Always closed,worst,Normal,0.0,0.2
+Battery cost +25%,Always closed,worst,Intertie trip,876.3574440061496,0.25
+Battery cost +25%,Always closed,worst,City feeder trip,946.5962805621034,0.15
+Battery cost +25%,Always closed,worst,Low wind,251.45896825455188,0.15
+Battery cost +25%,Always closed,worst,Intertie trip + low wind,876.3574440061496,0.1
+Battery cost +25%,Always closed,worst,Both interties fail,876.3574440061496,0.05
+Battery cost +25%,Always closed,worst,Heat stress,394.33696961485424,0.1
+Battery cost +25%,Normally open,expected,Normal,0.0,0.2
+Battery cost +25%,Normally open,expected,Intertie trip,278.4113759743662,0.25
+Battery cost +25%,Normally open,expected,City feeder trip,330.1084459383443,0.15
+Battery cost +25%,Normally open,expected,Low wind,239.05337016075896,0.15
+Battery cost +25%,Normally open,expected,Intertie trip + low wind,317.6977791153425,0.1
+Battery cost +25%,Normally open,expected,Both interties fail,1088.0743015209127,0.05
+Battery cost +25%,Normally open,expected,Heat stress,513.0256675667439,0.1
+Battery cost +25%,Normally open,worst,Normal,0.0,0.2
+Battery cost +25%,Normally open,worst,Intertie trip,876.3574440061495,0.25
+Battery cost +25%,Normally open,worst,City feeder trip,946.5962805621032,0.15
+Battery cost +25%,Normally open,worst,Low wind,251.45896825455188,0.15
+Battery cost +25%,Normally open,worst,Intertie trip + low wind,876.3574440061495,0.1
+Battery cost +25%,Normally open,worst,Both interties fail,876.3574440061495,0.05
+Battery cost +25%,Normally open,worst,Heat stress,394.3369696148542,0.1
+Tie reactance +50%,Always closed,expected,Normal,0.0,0.2
+Tie reactance +50%,Always closed,expected,Intertie trip,269.8510485581445,0.25
+Tie reactance +50%,Always closed,expected,City feeder trip,346.8813917226462,0.15
+Tie reactance +50%,Always closed,expected,Low wind,205.74082637749987,0.15
+Tie reactance +50%,Always closed,expected,Intertie trip + low wind,309.1374516991225,0.1
+Tie reactance +50%,Always closed,expected,Both interties fail,1104.8472473052145,0.05
+Tie reactance +50%,Always closed,expected,Heat stress,0.0,0.1
+Tie reactance +50%,Always closed,worst,Normal,0.0,0.2
+Tie reactance +50%,Always closed,worst,Intertie trip,876.3574440061498,0.25
+Tie reactance +50%,Always closed,worst,City feeder trip,946.5962805621034,0.15
+Tie reactance +50%,Always closed,worst,Low wind,251.45896825455188,0.15
+Tie reactance +50%,Always closed,worst,Intertie trip + low wind,876.3574440061498,0.1
+Tie reactance +50%,Always closed,worst,Both interties fail,876.3574440061498,0.05
+Tie reactance +50%,Always closed,worst,Heat stress,394.33696961485424,0.1
+Tie reactance +50%,Normally open,expected,Normal,0.0,0.2
+Tie reactance +50%,Normally open,expected,Intertie trip,269.9258868171255,0.25
+Tie reactance +50%,Normally open,expected,City feeder trip,342.61882945929347,0.15
+Tie reactance +50%,Normally open,expected,Low wind,211.31706319698225,0.15
+Tie reactance +50%,Normally open,expected,Intertie trip + low wind,309.21228995810145,0.1
+Tie reactance +50%,Normally open,expected,Both interties fail,1100.5846850418618,0.05
+Tie reactance +50%,Normally open,expected,Heat stress,525.5360510876931,0.1
+Tie reactance +50%,Normally open,worst,Normal,0.0,0.2
+Tie reactance +50%,Normally open,worst,Intertie trip,876.3574440061498,0.25
+Tie reactance +50%,Normally open,worst,City feeder trip,946.5962805621034,0.15
+Tie reactance +50%,Normally open,worst,Low wind,251.45896825455188,0.15
+Tie reactance +50%,Normally open,worst,Intertie trip + low wind,876.3574440061498,0.1
+Tie reactance +50%,Normally open,worst,Both interties fail,876.3574440061498,0.05
+Tie reactance +50%,Normally open,worst,Heat stress,394.33696961485424,0.1
+Empty battery,Always closed,expected,Normal,0.0,0.2
+Empty battery,Always closed,expected,Intertie trip,281.3743551351478,0.25
+Empty battery,Always closed,expected,City feeder trip,341.07901053663704,0.15
+Empty battery,Always closed,expected,Low wind,235.59917538956103,0.15
+Empty battery,Always closed,expected,Intertie trip + low wind,320.6607582761247,0.1
+Empty battery,Always closed,expected,Both interties fail,1099.0448661192054,0.05
+Empty battery,Always closed,expected,Heat stress,93.30363606105374,0.1
+Empty battery,Always closed,worst,Normal,0.0,0.2
+Empty battery,Always closed,worst,Intertie trip,876.3574440061495,0.25
+Empty battery,Always closed,worst,City feeder trip,946.5962805621031,0.15
+Empty battery,Always closed,worst,Low wind,251.4589682545506,0.15
+Empty battery,Always closed,worst,Intertie trip + low wind,876.3574440061495,0.1
+Empty battery,Always closed,worst,Both interties fail,876.3574440061495,0.05
+Empty battery,Always closed,worst,Heat stress,394.3369696148542,0.1
+Empty battery,Normally open,expected,Normal,0.0,0.2
+Empty battery,Normally open,expected,Intertie trip,287.98166860848426,0.25
+Empty battery,Normally open,expected,City feeder trip,321.52500227125904,0.15
+Empty battery,Normally open,expected,Low wind,248.06844698800157,0.15
+Empty battery,Normally open,expected,Intertie trip + low wind,327.2680717494594,0.1
+Empty battery,Normally open,expected,Both interties fail,1076.3959991365527,0.05
+Empty battery,Normally open,expected,Heat stress,501.3473651823841,0.1
+Empty battery,Normally open,worst,Normal,0.0,0.2
+Empty battery,Normally open,worst,Intertie trip,876.3574440061498,0.25
+Empty battery,Normally open,worst,City feeder trip,946.5962805621035,0.15
+Empty battery,Normally open,worst,Low wind,251.45896825455188,0.15
+Empty battery,Normally open,worst,Intertie trip + low wind,876.3574440061498,0.1
+Empty battery,Normally open,worst,Both interties fail,876.3574440061498,0.05
+Empty battery,Normally open,worst,Heat stress,394.33696961485424,0.1
+30% initial charge,Always closed,expected,Normal,0.0,0.2
+30% initial charge,Always closed,expected,Intertie trip,273.29843235880384,0.25
+30% initial charge,Always closed,expected,City feeder trip,344.47945697097873,0.15
+30% initial charge,Always closed,expected,Low wind,231.4872452096264,0.15
+30% initial charge,Always closed,expected,Intertie trip + low wind,312.58483549978064,0.1
+30% initial charge,Always closed,expected,Both interties fail,1102.4453125535472,0.05
+30% initial charge,Always closed,expected,Heat stress,89.84576126753944,0.1
+30% initial charge,Always closed,worst,Normal,0.0,0.2
+30% initial charge,Always closed,worst,Intertie trip,876.3574440061495,0.25
+30% initial charge,Always closed,worst,City feeder trip,946.5962805621032,0.15
+30% initial charge,Always closed,worst,Low wind,251.45896825455188,0.15
+30% initial charge,Always closed,worst,Intertie trip + low wind,876.3574440061495,0.1
+30% initial charge,Always closed,worst,Both interties fail,876.3574440061495,0.05
+30% initial charge,Always closed,worst,Heat stress,394.3369696148542,0.1
+30% initial charge,Normally open,expected,Normal,0.0,0.2
+30% initial charge,Normally open,expected,Intertie trip,278.9332906790792,0.25
+30% initial charge,Normally open,expected,City feeder trip,330.1594427145301,0.15
+30% initial charge,Normally open,expected,Low wind,239.03638894233842,0.15
+30% initial charge,Normally open,expected,Intertie trip + low wind,318.21969382005227,0.1
+30% initial charge,Normally open,expected,Both interties fail,1088.0714281220232,0.05
+30% initial charge,Normally open,expected,Heat stress,513.0227941678545,0.1
+30% initial charge,Normally open,worst,Normal,0.0,0.2
+30% initial charge,Normally open,worst,Intertie trip,876.3574440061496,0.25
+30% initial charge,Normally open,worst,City feeder trip,946.5962805621033,0.15
+30% initial charge,Normally open,worst,Low wind,251.45896825455188,0.15
+30% initial charge,Normally open,worst,Intertie trip + low wind,876.3574440061496,0.1
+30% initial charge,Normally open,worst,Both interties fail,876.3574440061496,0.05
+30% initial charge,Normally open,worst,Heat stress,394.33696961485424,0.1

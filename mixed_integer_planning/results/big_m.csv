@@ -1,0 +1,235 @@
+case,policy,objective,line,big_m_mw
+Reference,Always closed,expected,Normal/Bypass,141.66666666666669
+Reference,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Reference,Always closed,expected,City feeder trip/Bypass,340.0
+Reference,Always closed,expected,Low wind/Bypass,141.66666666666669
+Reference,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Reference,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Reference,Always closed,worst,Normal/Bypass,141.66666666666669
+Reference,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Reference,Always closed,worst,City feeder trip/Bypass,340.0
+Reference,Always closed,worst,Low wind/Bypass,141.66666666666669
+Reference,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Reference,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Reference,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Reference,Normally open,expected,City feeder trip/Bypass,340.0
+Reference,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Reference,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Reference,Normally open,worst,City feeder trip/Bypass,340.0
+Reference,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 30M,Always closed,expected,Normal/Bypass,141.66666666666669
+Budget 30M,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Budget 30M,Always closed,expected,City feeder trip/Bypass,340.0
+Budget 30M,Always closed,expected,Low wind/Bypass,141.66666666666669
+Budget 30M,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 30M,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Budget 30M,Always closed,worst,Normal/Bypass,141.66666666666669
+Budget 30M,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Budget 30M,Always closed,worst,City feeder trip/Bypass,340.0
+Budget 30M,Always closed,worst,Low wind/Bypass,141.66666666666669
+Budget 30M,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 30M,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Budget 30M,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Budget 30M,Normally open,expected,City feeder trip/Bypass,340.0
+Budget 30M,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 30M,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Budget 30M,Normally open,worst,City feeder trip/Bypass,340.0
+Budget 30M,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 45M,Always closed,expected,Normal/Bypass,141.66666666666669
+Budget 45M,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Budget 45M,Always closed,expected,City feeder trip/Bypass,340.0
+Budget 45M,Always closed,expected,Low wind/Bypass,141.66666666666669
+Budget 45M,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 45M,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Budget 45M,Always closed,worst,Normal/Bypass,141.66666666666669
+Budget 45M,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Budget 45M,Always closed,worst,City feeder trip/Bypass,340.0
+Budget 45M,Always closed,worst,Low wind/Bypass,141.66666666666669
+Budget 45M,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 45M,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Budget 45M,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Budget 45M,Normally open,expected,City feeder trip/Bypass,340.0
+Budget 45M,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 45M,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Budget 45M,Normally open,worst,City feeder trip/Bypass,340.0
+Budget 45M,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 70M,Always closed,expected,Normal/Bypass,141.66666666666669
+Budget 70M,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Budget 70M,Always closed,expected,City feeder trip/Bypass,340.0
+Budget 70M,Always closed,expected,Low wind/Bypass,141.66666666666669
+Budget 70M,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 70M,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Budget 70M,Always closed,worst,Normal/Bypass,141.66666666666669
+Budget 70M,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Budget 70M,Always closed,worst,City feeder trip/Bypass,340.0
+Budget 70M,Always closed,worst,Low wind/Bypass,141.66666666666669
+Budget 70M,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 70M,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Budget 70M,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Budget 70M,Normally open,expected,City feeder trip/Bypass,340.0
+Budget 70M,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 70M,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Budget 70M,Normally open,worst,City feeder trip/Bypass,340.0
+Budget 70M,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 85M,Always closed,expected,Normal/Bypass,141.66666666666669
+Budget 85M,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Budget 85M,Always closed,expected,City feeder trip/Bypass,340.0
+Budget 85M,Always closed,expected,Low wind/Bypass,141.66666666666669
+Budget 85M,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 85M,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Budget 85M,Always closed,worst,Normal/Bypass,141.66666666666669
+Budget 85M,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Budget 85M,Always closed,worst,City feeder trip/Bypass,340.0
+Budget 85M,Always closed,worst,Low wind/Bypass,141.66666666666669
+Budget 85M,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 85M,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Budget 85M,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Budget 85M,Normally open,expected,City feeder trip/Bypass,340.0
+Budget 85M,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Budget 85M,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Budget 85M,Normally open,worst,City feeder trip/Bypass,340.0
+Budget 85M,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Common-mode weight 20%,Always closed,expected,Normal/Bypass,141.66666666666669
+Common-mode weight 20%,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Common-mode weight 20%,Always closed,expected,City feeder trip/Bypass,340.0
+Common-mode weight 20%,Always closed,expected,Low wind/Bypass,141.66666666666669
+Common-mode weight 20%,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Common-mode weight 20%,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Common-mode weight 20%,Always closed,worst,Normal/Bypass,141.66666666666669
+Common-mode weight 20%,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Common-mode weight 20%,Always closed,worst,City feeder trip/Bypass,340.0
+Common-mode weight 20%,Always closed,worst,Low wind/Bypass,141.66666666666669
+Common-mode weight 20%,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Common-mode weight 20%,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Common-mode weight 20%,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Common-mode weight 20%,Normally open,expected,City feeder trip/Bypass,340.0
+Common-mode weight 20%,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Common-mode weight 20%,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Common-mode weight 20%,Normally open,worst,City feeder trip/Bypass,340.0
+Common-mode weight 20%,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Common-mode weight 50%,Always closed,expected,Normal/Bypass,141.66666666666669
+Common-mode weight 50%,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Common-mode weight 50%,Always closed,expected,City feeder trip/Bypass,340.0
+Common-mode weight 50%,Always closed,expected,Low wind/Bypass,141.66666666666669
+Common-mode weight 50%,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Common-mode weight 50%,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Common-mode weight 50%,Always closed,worst,Normal/Bypass,141.66666666666669
+Common-mode weight 50%,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Common-mode weight 50%,Always closed,worst,City feeder trip/Bypass,340.0
+Common-mode weight 50%,Always closed,worst,Low wind/Bypass,141.66666666666669
+Common-mode weight 50%,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Common-mode weight 50%,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Common-mode weight 50%,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Common-mode weight 50%,Normally open,expected,City feeder trip/Bypass,340.0
+Common-mode weight 50%,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Common-mode weight 50%,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Common-mode weight 50%,Normally open,worst,City feeder trip/Bypass,340.0
+Common-mode weight 50%,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Tie cost +25%,Always closed,expected,Normal/Bypass,141.66666666666669
+Tie cost +25%,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Tie cost +25%,Always closed,expected,City feeder trip/Bypass,340.0
+Tie cost +25%,Always closed,expected,Low wind/Bypass,141.66666666666669
+Tie cost +25%,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Tie cost +25%,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Tie cost +25%,Always closed,worst,Normal/Bypass,141.66666666666669
+Tie cost +25%,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Tie cost +25%,Always closed,worst,City feeder trip/Bypass,340.0
+Tie cost +25%,Always closed,worst,Low wind/Bypass,141.66666666666669
+Tie cost +25%,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Tie cost +25%,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Tie cost +25%,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Tie cost +25%,Normally open,expected,City feeder trip/Bypass,340.0
+Tie cost +25%,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Tie cost +25%,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Tie cost +25%,Normally open,worst,City feeder trip/Bypass,340.0
+Tie cost +25%,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Solar cost +25%,Always closed,expected,Normal/Bypass,141.66666666666669
+Solar cost +25%,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Solar cost +25%,Always closed,expected,City feeder trip/Bypass,340.0
+Solar cost +25%,Always closed,expected,Low wind/Bypass,141.66666666666669
+Solar cost +25%,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Solar cost +25%,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Solar cost +25%,Always closed,worst,Normal/Bypass,141.66666666666669
+Solar cost +25%,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Solar cost +25%,Always closed,worst,City feeder trip/Bypass,340.0
+Solar cost +25%,Always closed,worst,Low wind/Bypass,141.66666666666669
+Solar cost +25%,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Solar cost +25%,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Solar cost +25%,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Solar cost +25%,Normally open,expected,City feeder trip/Bypass,340.0
+Solar cost +25%,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Solar cost +25%,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Solar cost +25%,Normally open,worst,City feeder trip/Bypass,340.0
+Solar cost +25%,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Battery cost +25%,Always closed,expected,Normal/Bypass,141.66666666666669
+Battery cost +25%,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Battery cost +25%,Always closed,expected,City feeder trip/Bypass,340.0
+Battery cost +25%,Always closed,expected,Low wind/Bypass,141.66666666666669
+Battery cost +25%,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Battery cost +25%,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Battery cost +25%,Always closed,worst,Normal/Bypass,141.66666666666669
+Battery cost +25%,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Battery cost +25%,Always closed,worst,City feeder trip/Bypass,340.0
+Battery cost +25%,Always closed,worst,Low wind/Bypass,141.66666666666669
+Battery cost +25%,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Battery cost +25%,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Battery cost +25%,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Battery cost +25%,Normally open,expected,City feeder trip/Bypass,340.0
+Battery cost +25%,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Battery cost +25%,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Battery cost +25%,Normally open,worst,City feeder trip/Bypass,340.0
+Battery cost +25%,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Tie reactance +50%,Always closed,expected,Normal/Bypass,94.44444444444444
+Tie reactance +50%,Always closed,expected,Intertie trip/Bypass,187.7777777777778
+Tie reactance +50%,Always closed,expected,City feeder trip/Bypass,250.0
+Tie reactance +50%,Always closed,expected,Low wind/Bypass,94.44444444444444
+Tie reactance +50%,Always closed,expected,Intertie trip + low wind/Bypass,187.7777777777778
+Tie reactance +50%,Always closed,expected,Heat stress/Bypass,82.88888888888889
+Tie reactance +50%,Always closed,worst,Normal/Bypass,94.44444444444444
+Tie reactance +50%,Always closed,worst,Intertie trip/Bypass,187.7777777777778
+Tie reactance +50%,Always closed,worst,City feeder trip/Bypass,250.0
+Tie reactance +50%,Always closed,worst,Low wind/Bypass,94.44444444444444
+Tie reactance +50%,Always closed,worst,Intertie trip + low wind/Bypass,187.7777777777778
+Tie reactance +50%,Always closed,worst,Heat stress/Bypass,82.88888888888889
+Tie reactance +50%,Normally open,expected,Intertie trip/Bypass,187.7777777777778
+Tie reactance +50%,Normally open,expected,City feeder trip/Bypass,250.0
+Tie reactance +50%,Normally open,expected,Intertie trip + low wind/Bypass,187.7777777777778
+Tie reactance +50%,Normally open,worst,Intertie trip/Bypass,187.7777777777778
+Tie reactance +50%,Normally open,worst,City feeder trip/Bypass,250.0
+Tie reactance +50%,Normally open,worst,Intertie trip + low wind/Bypass,187.7777777777778
+Empty battery,Always closed,expected,Normal/Bypass,141.66666666666669
+Empty battery,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+Empty battery,Always closed,expected,City feeder trip/Bypass,340.0
+Empty battery,Always closed,expected,Low wind/Bypass,141.66666666666669
+Empty battery,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Empty battery,Always closed,expected,Heat stress/Bypass,124.33333333333334
+Empty battery,Always closed,worst,Normal/Bypass,141.66666666666669
+Empty battery,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+Empty battery,Always closed,worst,City feeder trip/Bypass,340.0
+Empty battery,Always closed,worst,Low wind/Bypass,141.66666666666669
+Empty battery,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+Empty battery,Always closed,worst,Heat stress/Bypass,124.33333333333334
+Empty battery,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+Empty battery,Normally open,expected,City feeder trip/Bypass,340.0
+Empty battery,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+Empty battery,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+Empty battery,Normally open,worst,City feeder trip/Bypass,340.0
+Empty battery,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669
+30% initial charge,Always closed,expected,Normal/Bypass,141.66666666666669
+30% initial charge,Always closed,expected,Intertie trip/Bypass,246.66666666666669
+30% initial charge,Always closed,expected,City feeder trip/Bypass,340.0
+30% initial charge,Always closed,expected,Low wind/Bypass,141.66666666666669
+30% initial charge,Always closed,expected,Intertie trip + low wind/Bypass,246.66666666666669
+30% initial charge,Always closed,expected,Heat stress/Bypass,124.33333333333334
+30% initial charge,Always closed,worst,Normal/Bypass,141.66666666666669
+30% initial charge,Always closed,worst,Intertie trip/Bypass,246.66666666666669
+30% initial charge,Always closed,worst,City feeder trip/Bypass,340.0
+30% initial charge,Always closed,worst,Low wind/Bypass,141.66666666666669
+30% initial charge,Always closed,worst,Intertie trip + low wind/Bypass,246.66666666666669
+30% initial charge,Always closed,worst,Heat stress/Bypass,124.33333333333334
+30% initial charge,Normally open,expected,Intertie trip/Bypass,246.66666666666669
+30% initial charge,Normally open,expected,City feeder trip/Bypass,340.0
+30% initial charge,Normally open,expected,Intertie trip + low wind/Bypass,246.66666666666669
+30% initial charge,Normally open,worst,Intertie trip/Bypass,246.66666666666669
+30% initial charge,Normally open,worst,City feeder trip/Bypass,340.0
+30% initial charge,Normally open,worst,Intertie trip + low wind/Bypass,246.66666666666669

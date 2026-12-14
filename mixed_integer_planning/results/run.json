@@ -1,0 +1,247 @@
+{
+  "price_basis": "illustrative 2022 EUR",
+  "python": "3.14.10",
+  "packages": {
+    "pypsa": "1.0.7",
+    "linopy": "0.10.1",
+    "highspy": "1.16.1",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "settings": [
+    {
+      "name": "Reference",
+      "budget": 55.0,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Budget 30M",
+      "budget": 30,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Budget 45M",
+      "budget": 45,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Budget 70M",
+      "budget": 70,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Budget 85M",
+      "budget": 85,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Common-mode weight 20%",
+      "budget": 55.0,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.2,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Common-mode weight 50%",
+      "budget": 55.0,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.5,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Tie cost +25%",
+      "budget": 55.0,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 37.5,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Solar cost +25%",
+      "budget": 55.0,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.25,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Battery cost +25%",
+      "budget": 55.0,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.5,
+      "energy_cost": 0.1875,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "Tie reactance +50%",
+      "budget": 55.0,
+      "initial_soc": 0.6,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 27.0,
+      "tie_mw": 35
+    },
+    {
+      "name": "Empty battery",
+      "budget": 55.0,
+      "initial_soc": 0,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    },
+    {
+      "name": "30% initial charge",
+      "budget": 55.0,
+      "initial_soc": 0.3,
+      "common_mode_weight": 0.05,
+      "solar_cost": 1.0,
+      "power_cost": 0.4,
+      "energy_cost": 0.15,
+      "tie_cost": 30.0,
+      "tie_x": 18,
+      "tie_mw": 35
+    }
+  ],
+  "events": [
+    {
+      "name": "Normal",
+      "weight": 0.2,
+      "failed": [],
+      "wind": 1.0,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Intertie trip",
+      "weight": 0.25,
+      "failed": [
+        "Critical"
+      ],
+      "wind": 1.0,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "City feeder trip",
+      "weight": 0.15,
+      "failed": [
+        "City feeder"
+      ],
+      "wind": 1.0,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Low wind",
+      "weight": 0.15,
+      "failed": [],
+      "wind": 0.45,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Intertie trip + low wind",
+      "weight": 0.1,
+      "failed": [
+        "Critical"
+      ],
+      "wind": 0.45,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Both interties fail",
+      "weight": 0.05,
+      "failed": [
+        "Critical",
+        "Bypass"
+      ],
+      "wind": 1.0,
+      "city_demand": 1.0,
+      "feeder_rating": 1.0
+    },
+    {
+      "name": "Heat stress",
+      "weight": 0.1,
+      "failed": [],
+      "wind": 1.0,
+      "city_demand": 1.2,
+      "feeder_rating": 0.35
+    }
+  ],
+  "threads": 1,
+  "sweep_workers": 3,
+  "primal_dual_and_mip_feasibility": 1e-08,
+  "relative_mip_gap": 0,
+  "absolute_mip_gap": 1e-08,
+  "ens_retention_mwh": 1e-06,
+  "validation_tolerance": 1e-05,
+  "configurations": 52,
+  "stages": 208,
+  "elapsed_seconds": 809.5423313110368,
+  "pilot_included": false
+}
