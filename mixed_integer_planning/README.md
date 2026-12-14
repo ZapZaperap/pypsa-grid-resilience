@@ -6,9 +6,9 @@ How does the option to build a passive backup line change resilience planning un
 
 The planner chooses one scenario-independent solar capacity $S$ in MW, battery power $P$ in MW, battery stored energy $E$ in MWh, and a binary bypass decision $z$. The wind-to-city bypass has a 35 MW rating, 18 Ω reactance, and illustrative €30 million capital cost. At the reference, the budget in millions of illustrative 2022 EUR is
 
-$$
+```math
 S+0.40P+0.15E+30z\le 55.
-$$
+```
 
 The **always-closed** policy connects a built bypass in every event where the line survives. The **normally-open** policy connects a built and surviving bypass only when the original intertie or the city feeder is physically removed. It stays open under normal operation, low wind alone, and heat stress with the city feeder derated but intact. The common-mode event removes both interties under either policy. This is a deliberately conservative switching rule. It does not search for an optimal operational policy, and a congestion-triggered rule is a separate extension. Here line status is prescribed for the entire realised event, conditional on the investment. The model assumes dispatch is feasible on the resulting grid and does not simulate switching transients or reconnection procedures.
 
@@ -18,22 +18,22 @@ The model creates one physical network copy per event. Failed original lines are
 
 PyPSA 1.0.7 builds cycle constraints from the topology supplied when the model is created. A cycle matrix containing the optional bypass would remain in force when the binary variable is zero. The MILP removes that KVL block and replaces it with explicit phase-angle equations. Nodal balances, fixed thermal ratings, generation limits, and storage equations remain in PyPSA. This reproduces the standard lossless linear flow model for every fixed topology. [PyPSA linear power flow](https://docs.pypsa.org/v1.0.7/user-guide/linear-power-flow/)
 
-With phase angles in milliradians and all AC buses at 115 kV, $b_l=115^2/(1000x_l)$ in MW/mrad. For each surviving original line $l=(i,j)$, enforce $f_l=b_l(\theta_i-\theta_j)$ and $|f_l|\le F_l$. For the eligible candidate, enforce
+With phase angles in milliradians and all AC buses at 115 kV, $`b_l=115^2/(1000x_l)`$ in MW/mrad. For each surviving original line $`l=(i,j)`$, enforce $`f_l=b_l(\theta_i-\theta_j)`$ and $`|f_l|\le F_l`$. For the eligible candidate, enforce
 
-$$
+```math
 -F_lz\le f_l\le F_lz,\qquad
 -M_{l,s}(1-z)\le f_l-b_l(\theta_i-\theta_j)\le M_{l,s}(1-z).
-$$
+```
 
-**Angle references and bounds.** For each connected component of the graph containing the surviving original lines and any eligible candidate, select one reference bus and set its angle to zero. Bound each angle in that component by the sum of rated absolute angle drops on its edges, $\sum_l F_l/b_l$. Any realised component has a simple path from an anchor whose absolute drop is no larger than this sum. If turning off the candidate splits a potential component, the part without the reference can choose its own common offset. It can therefore be placed inside the envelope without changing any flow. Choosing separate fixed zero angles at both endpoints before knowing the build decision could instead restrict the connected solution.
+**Angle references and bounds.** For each connected component of the graph containing the surviving original lines and any eligible candidate, select one reference bus and set its angle to zero. Bound each angle in that component by the sum of rated absolute angle drops on its edges, $`\sum_l F_l/b_l`$. Any realised component has a simple path from an anchor whose absolute drop is no larger than this sum. If turning off the candidate splits a potential component, the part without the reference can choose its own common offset. It can therefore be placed inside the envelope without changing any flow. Choosing separate fixed zero angles at both endpoints before knowing the build decision could instead restrict the connected solution.
 
-When the bypass is off its flow is zero. If its endpoints are still connected through original lines, a shortest path weighted by rated angle drops gives an upper bound on the magnitude of the endpoint angle difference. Otherwise the sum of the two bus bounds is valid. Multiplying the appropriate bound by $b_l$ gives a scenario-specific $M$ in MW. The normal configuration at reference ratings gives $M=(5\cdot150+12\cdot110+4\cdot120)/18=141.67$ MW. The resulting constraints permit the flow–angle law only when the line is active and permit zero transfer through an open line. [Fisher, O’Neill and Ferris, Optimal Transmission Switching](https://pages.cs.wisc.edu/~ferris/papers/transmission.pdf)
+When the bypass is off its flow is zero. If its endpoints are still connected through original lines, a shortest path weighted by rated angle drops gives an upper bound on the magnitude of the endpoint angle difference. Otherwise the sum of the two bus bounds is valid. Multiplying the appropriate bound by $`b_l`$ gives a scenario-specific $M$ in MW. The normal configuration at reference ratings gives $`M=(5\cdot150+12\cdot110+4\cdot120)/18=141.67`$ MW. The resulting constraints permit the flow–angle law only when the line is active and permit zero transfer through an open line. [Fisher, O’Neill and Ferris, Optimal Transmission Switching](https://pages.cs.wisc.edu/~ferris/papers/transmission.pdf)
 
 ## Objectives and dispatch
 
 As in Level 2a, investment is common across events and recourse knows the realised event and its complete hourly profiles. The battery starts with 60% of installed energy unless varied in sensitivity. The battery can charge only from connected supply, with 85% round-trip efficiency and no terminal charge target.
 
-The first solve minimises $\sum_s p_s ENS_s$ or minimises an epigraph $w$ with $w\ge ENS_s$ for all events. The second minimises capital expenditure while preserving that optimum within $10^{-6}$ MWh. With the resulting investments fixed, a third solve minimises the sum of ENS across events. A fourth pass minimises grid-side charge plus discharge while preserving **each event’s** ENS within $10^{-6}$ MWh. This removes artificial simultaneous operation without adding hourly binaries. Operating cost does not enter the planning objectives.
+The first solve minimises $`\sum_s p_s ENS_s`$ or minimises an epigraph $w$ with $`w\ge ENS_s`$ for all events. The second minimises capital expenditure while preserving that optimum within $`10^{-6}`$ MWh. With the resulting investments fixed, a third solve minimises the sum of ENS across events. A fourth pass minimises grid-side charge plus discharge while preserving **each event’s** ENS within $`10^{-6}`$ MWh. This removes artificial simultaneous operation without adding hourly binaries. Operating cost does not enter the planning objectives.
 
 ## Reproduce
 
@@ -45,7 +45,7 @@ python -m mixed_integer_planning.run --skip-pilot
 python -m unittest discover -s tests -v
 ```
 
-Running the study without flags runs the pilot and full study in sequence. The pilot uses Normal, Intertie trip and Both interties fail with renormalised original weights. The full model uses all seven, with the original weights in the reference case. The runner records chosen capacities, policy, line status, scenario ENS, hourly flows, big-M coefficients, enumeration, solve timings, node counts, and optimality gaps under `mixed_integer_planning/results/`. The solver uses one thread, feasibility tolerances of $10^{-8}$, zero relative MIP gap and $10^{-8}$ absolute MIP gap.
+Running the study without flags runs the pilot and full study in sequence. The pilot uses Normal, Intertie trip and Both interties fail with renormalised original weights. The full model uses all seven, with the original weights in the reference case. The runner records chosen capacities, policy, line status, scenario ENS, hourly flows, big-M coefficients, enumeration, solve timings, node counts, and optimality gaps under `mixed_integer_planning/results/`. The solver uses one thread, feasibility tolerances of $`10^{-8}`$, zero relative MIP gap and $`10^{-8}`$ absolute MIP gap.
 
 The [analysis notebook](analysis_mixed_integer_planning.ipynb) compares the reference portfolios, policies and sensitivities and regenerates the figures. See the [project setup](../README.md#reproduce-the-results) for notebook execution.
 

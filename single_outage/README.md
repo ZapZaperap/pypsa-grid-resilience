@@ -35,7 +35,7 @@ Every event starts at 06:00 on the same synthetic day and lasts 6, 12, 24 or 48 
 
 Western demand is a daily sinusoid of 13 ± 2 MW peaking at 17:00. City demand is a 72 MW base, a daily 9 MW harmonic peaking at 18:00 and a 5 MW Gaussian morning bump centred at 08:00 with a 3-hour scale. The 280 MW wind fleet has a capacity factor of 0.48 plus sinusoidal variations of amplitudes 0.14 and 0.06 and periods of 36 and 15 hours. Existing eastern generation is 12 MW AC of PV and 18 MW of dispatchable gas. PV follows a half sine from 06:00 to 18:00, with peaks of 0.90 and 0.63 per unit on the first and second day. All renewable marginal costs are zero. Gas costs €85/MWh, battery discharge costs €1/MWh, and shedding costs €10,000/MWh. These are illustrative dispatch inputs. The first 200 MW wind assumption yielded shedding even with the critical line intact. The wind increase was chosen to make the intact 48-hour baseline adequate before comparing the upgrades.
 
-The battery begins at 60% of nameplate energy (72 MWh), with symmetric charge and discharge efficiencies of $\sqrt{0.85}$, zero standing loss and a free terminal state of charge. The batteries studied can charge from any physically available generation, including existing eastern PV or gas in the island. Since demand exceeds that island's generation at all reference hours, the battery has no surplus to charge from in the reference run. There is no pre-event dispatch or cyclic storage constraint. The energy present at failure is assumed to have been acquired before the event, and its acquisition cost falls outside the event objective.
+The battery begins at 60% of nameplate energy (72 MWh), with symmetric charge and discharge efficiencies of $`\sqrt{0.85}`$, zero standing loss and a free terminal state of charge. The batteries studied can charge from any physically available generation, including existing eastern PV or gas in the island. Since demand exceeds that island's generation at all reference hours, the battery has no surplus to charge from in the reference run. There is no pre-event dispatch or cyclic storage constraint. The energy present at failure is assumed to have been acquired before the event, and its acquisition cost falls outside the event objective.
 
 ### Cost and technology references
 
@@ -45,33 +45,33 @@ The battery begins at 60% of nameplate energy (72 MWh), with symmetric charge an
 
 ## Optimisation
 
-At each hour $t$, the variables are real generation $p_{g,t}$, demand shortfall $u_{b,t}$, signed branch flow $f_{\ell,t}$, battery charging $c_t$, discharging $d_t$, and stored energy $e_t$. With hourly duration $\Delta t=1$ h, the operating objective is
+At each hour $t$, the variables are real generation $`p_{g,t}`$, demand shortfall $`u_{b,t}`$, signed branch flow $`f_{\ell,t}`$, battery charging $`c_t`$, discharging $`d_t`$, and stored energy $`e_t`$. With hourly duration $`\Delta t=1`$ h, the operating objective is
 
-$$
+```math
 \min \sum_t \Delta t \left(\sum_g C_g p_{g,t}
  + 10{,}000\sum_b u_{b,t} + C_{\rm batt}d_t\right).
-$$
+```
 
 Using an incidence matrix $K$ with +1 at a line's sending endpoint and −1 at its receiving endpoint, each bus balances injections and outgoing flows.
 
-$$
+```math
 \sum_{g\in b}p_{g,t}+u_{b,t}
  +\mathbf{1}_{b=\mathrm{City}}(d_t-c_t)-D_{b,t}
  = \sum_{\ell}K_{b\ell}f_{\ell,t}.
-$$
+```
 
-Generation obeys $0\le p_{g,t}\le a_{g,t}P_g$ and shedding obeys $0\le u_{b,t}\le D_{b,t}$. Gas is continuously available with zero minimum output. Lines obey $|f_{\ell,t}|\le F_\ell$ and Kirchhoff's voltage law, equivalent to $f_\ell=(\theta_{\rm from}-\theta_{\rm to})/x_{\ell,\rm pu}$ in compatible base units. PyPSA enforces the cycle form of this constraint. The battery evolves as
+Generation obeys $`0\le p_{g,t}\le a_{g,t}P_g`$ and shedding obeys $`0\le u_{b,t}\le D_{b,t}`$. Gas is continuously available with zero minimum output. Lines obey $`|f_{\ell,t}|\le F_\ell`$ and Kirchhoff's voltage law, equivalent to $`f_\ell=(\theta_{\rm from}-\theta_{\rm to})/x_{\ell,\rm pu}`$ in compatible base units. PyPSA enforces the cycle form of this constraint. The battery evolves as
 
-$$
+```math
  e_t=e_{t-1}+\Delta t(\eta_c c_t-d_t/\eta_d),
  \qquad 0\le e_t\le E,\quad 0\le c_t,d_t\le P.
-$$
+```
 
 The implementation uses PyPSA `Line`, `Load`, `Generator` and `StorageUnit` components. Shedding is a high-cost generator capped by the actual hourly load at its bus. There is no mutually exclusive charge/discharge binary. Positive losses and a discharge cost remove useful cycling under the assumed costs and free curtailment. Each run solves dispatch for a fixed outage topology. Capacity expansion would co-optimise asset sizes, and security-constrained LOPF secures a common base dispatch against a list of contingencies. Here, each realised topology gets its own dispatch and the event horizon determines how much stored energy can help. [PyPSA security-constrained LOPF example](https://docs.pypsa.org/v1.0.7/examples/scigrid-sclopf/)
 
 ## Results
 
-ENS is $\sum_{b,t}u_{b,t}\Delta t$ in MWh. Avoided ENS is baseline ENS minus intervention ENS at the same duration and common assumptions. Dividing by incremental investment gives MWh avoided per million 2022 EUR for one event. An investment's annual or lifetime value would also depend on outage likelihood, duration distributions, asset life, recharge costs and the economic value of lost load.
+ENS is $`\sum_{b,t}u_{b,t}\Delta t`$ in MWh. Avoided ENS is baseline ENS minus intervention ENS at the same duration and common assumptions. Dividing by incremental investment gives MWh avoided per million 2022 EUR for one event. An investment's annual or lifetime value would also depend on outage likelihood, duration distributions, asset life, recharge costs and the economic value of lost load.
 
 | Outage (h) | Baseline ENS (MWh) | Redundancy ENS (MWh) | Local solar ENS (MWh) | Battery ENS (MWh) |
 |---:|---:|---:|---:|---:|

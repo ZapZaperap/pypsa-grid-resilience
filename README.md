@@ -4,13 +4,17 @@ How should a power system invest before it knows which disruption will occur? Th
 
 Renewable generation can be geographically concentrated, while demand and local backup capacity may be elsewhere. A second transmission route can restore access to remote generation after one line fails. Its value depends on which equipment survives, how much generation is available, and whether the planner prioritises typical outcomes or the most severe event.
 
+![Five-bus network with western wind, eastern demand, and an optional transmission bypass](uncertainty_planning/figures/topology.png)
+
+The four studies use this five-bus network. The dashed bypass, city feeder uprate, and added solar and battery are candidate investments whose availability depends on the study.
+
 ## From outage dispatch to network investment
 
 **Single-line outages.** A bypass, local solar and a battery were compared over outages of 6–48 hours. The bypass led because it reconnected the city to available western wind. During the 48-hour outage it reduced energy not served (ENS) from 2,506 to 826 MWh. Solar's contribution followed daylight, while the reference battery avoided 66 MWh at each duration because it relied on its initial charge. Sensitivity to outage length and starting charge changed the relative ranking of solar and storage. [Study 1 details](single_outage/README.md) · [Analysis notebook](single_outage/analysis_single_outage.ipynb)
 
 ![Energy not served versus outage duration for the baseline, bypass, solar and battery](single_outage/figures/ens.png)
 
-**Level 1 · Planning across failures.** The next study asked whether the bypass still led across seven disruption scenarios, including low wind and failure of both interties. At a €55 million budget, portfolio enumeration selected a bypass with 15 MW of solar on expected ENS and 30 MW of solar with a battery on worst-case ENS. Omitting the common-mode failure made both objectives choose the bypass with solar. A worst-case planner's decision can depend on which failures are considered even when their expected weights are small. [Level 1 details](uncertainty_planning/README.md) · [Analysis notebook](uncertainty_planning/analysis_uncertainty_planning.ipynb)
+**Level 1 · Planning across failures.** The next study asked whether the bypass still led across seven disruption scenarios, including low wind and failure of both interties. At a €55 million budget, portfolio enumeration selected a bypass with 15 MW of solar on optimizing for expected ENS and 30 MW of solar with a battery on optimzing for worst-case ENS. Omitting the common-mode failure made both objectives choose the bypass with solar. A worst-case planner's decision can depend on which failures are considered even when their expected weights are small. [Level 1 details](uncertainty_planning/README.md) · [Analysis notebook](uncertainty_planning/analysis_uncertainty_planning.ipynb)
 
 **Level 2a · Continuous investment.** Enumeration limited the sizes and combinations available. A coupled linear programme instead chose shared solar capacity, battery power, and battery energy before the event, with dispatch adapting afterwards. With transmission fixed and a €55 million budget, the expected-ENS solution included a small battery, while the worst-case solution bought 55 MW of solar. The expected benefit of adding storage was under 1 MWh compared with the all-solar choice and disappeared in the lower starting-charge cases. [Level 2a details](continuous_planning/README.md) · [Analysis notebook](continuous_planning/analysis_continuous_planning.ipynb)
 

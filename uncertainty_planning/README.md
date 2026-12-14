@@ -8,7 +8,7 @@ How does the preferred infrastructure portfolio change with the disruptions cons
 
 The study reuses the five-bus network, hourly profiles and operating costs from Study 1. The 280 MW western wind fleet serves the western hub load and supplies a city with 18 MW of gas generation and access to an existing 12 MW solar plant. Four 115 kV lines connect the baseline network. The optional bypass connects the wind bus directly to the city. Added PV is at the city bus in this study, so it remains accessible if the city feeder is lost. No baseline assets are changed.
 
-Each event starts at 06:00 and lasts 24 hours. An out-of-service line is physically omitted, and the full demand remains present even when a bus is islanded. The battery starts with 36 MWh (60% of nameplate), has symmetric one-way efficiencies of $\sqrt{0.85}$, and can charge if connected generation can supply it. The model assumes perfect foresight during the event and no opportunity to charge beforehand in anticipation of a specific failure. There is no cyclic or terminal state-of-charge target.
+Each event starts at 06:00 and lasts 24 hours. An out-of-service line is physically omitted, and the full demand remains present even when a bus is islanded. The battery starts with 36 MWh (60% of nameplate), has symmetric one-way efficiencies of $`\sqrt{0.85}`$, and can charge if connected generation can supply it. The model assumes perfect foresight during the event and no opportunity to charge beforehand in anticipation of a specific failure. There is no cyclic or terminal state-of-charge target.
 
 ### Event set
 
@@ -33,21 +33,21 @@ Weights are illustrative and normalised within each expected-value evaluation. T
 | PV | 15 MW AC per block at the city, up to two blocks | 15 per block |
 | Battery | 15 MW / 60 MWh | 15 |
 
-The line and battery assumptions are inherited or scaled from Study 1. Its cost references and illustrative limitations apply here. The feeder coefficient is an illustrative uprating cost for an existing corridor. The uprate changes the thermal rating while holding reactance fixed and gives no benefit when the feeder is physically removed. In the heat event it increases the derated limit from 42 to 56 MW. Enumeration includes all $2\times 2\times 3\times 2=24$ combinations, with the no-investment portfolio included. Every combination is simulated once per event so dispatch results can be reused as the budget and prices change. The reference budget is €55 million. A cheaper portfolio can be selected when it reaches the same objective.
+The line and battery assumptions are inherited or scaled from Study 1. Its cost references and illustrative limitations apply here. The feeder coefficient is an illustrative uprating cost for an existing corridor. The uprate changes the thermal rating while holding reactance fixed and gives no benefit when the feeder is physically removed. In the heat event it increases the derated limit from 42 to 56 MW. Enumeration includes all $`2\times 2\times 3\times 2=24`$ combinations, with the no-investment portfolio included. Every combination is simulated once per event so dispatch results can be reused as the budget and prices change. The reference budget is €55 million. A cheaper portfolio can be selected when it reaches the same objective.
 
 ## Dispatch and planning objectives
 
 For each fixed portfolio $x$ and realised event $s$, PyPSA minimises the operating cost over hourly generator outputs, load shedding, signed line flows and storage operation. The constraints used in [Study 1](../single_outage/README.md#optimisation) enforce nodal balances, generation availability, thermal ratings, Kirchhoff's voltage law and battery energy balance. Load shedding at each demand bus is capped at that hour's demand and costs 10,000 EUR/MWh. Gas costs 85 EUR/MWh, battery discharge costs 1 EUR/MWh, and renewable marginal costs are zero.
 
-For $ENS_s(x)$ equal to the sum of unserved power over buses and hours, investment cost $I(x)$, budget $B$, and normalised weights $p_s$, the two outer objectives are
+For $`ENS_s(x)`$ equal to the sum of unserved power over buses and hours, investment cost $`I(x)`$, budget $B$, and normalised weights $`p_s`$, the two outer objectives are
 
-$$
+```math
 \min_{x:I(x)\le B}\sum_s p_s ENS_s(x),
 \qquad
 \min_{x:I(x)\le B}\max_s ENS_s(x).
-$$
+```
 
-This has the structure of two-stage planning with recourse. The investment portfolio is common across scenarios, with event-dependent operational decisions after the disruption. Enumeration solves the outer decision over a finite candidate menu using independent continuous dispatch solves. This study has no shared capacity decision variables inside PyPSA. Numerical ties within $10^{-5}$ MWh are resolved by lower capital cost, then by portfolio label. Cost-resilience dominance requires an improvement in at least one dimension and no deterioration in any of the compared dimensions.
+This has the structure of two-stage planning with recourse. The investment portfolio is common across scenarios, with event-dependent operational decisions after the disruption. Enumeration solves the outer decision over a finite candidate menu using independent continuous dispatch solves. This study has no shared capacity decision variables inside PyPSA. Numerical ties within $`10^{-5}`$ MWh are resolved by lower capital cost, then by portfolio label. Cost-resilience dominance requires an improvement in at least one dimension and no deterioration in any of the compared dimensions.
 
 ## Reproduce the study
 
